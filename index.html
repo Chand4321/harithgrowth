@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Harith Growth | Custom POS, Software, AI Automation & Digital Growth</title>
-  <meta name="description" content="Harith Growth (harithgrowth.com) builds custom POS & CRM software, WhatsApp checkout automation, local Google SEO, and high-converting storefronts for ambitious Indian and global businesses." />
-
+  <meta name="description"
+    content="Harith Growth (harithgrowth.com) builds custom POS & CRM software, WhatsApp checkout automation, local Google SEO, and high-converting storefronts for ambitious Indian and global businesses." />
+  <link rel="icon" type="image/png" href="HarithGrowthLogo.png">
+  <link rel="apple-touch-icon" href="HarithGrowthLogo.png">
   <!-- Google Fonts: Inter for crisp UI clarity & Cormorant Garamond Italic for calligraphic editorial brand marks -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -55,19 +60,30 @@
       transform: translateY(22px);
       transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1), transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
     }
+
     .reveal.is-visible {
       opacity: 1;
       transform: translateY(0);
     }
-    .reveal-delay-1 { transition-delay: 80ms; }
-    .reveal-delay-2 { transition-delay: 160ms; }
-    .reveal-delay-3 { transition-delay: 240ms; }
+
+    .reveal-delay-1 {
+      transition-delay: 80ms;
+    }
+
+    .reveal-delay-2 {
+      transition-delay: 160ms;
+    }
+
+    .reveal-delay-3 {
+      transition-delay: 240ms;
+    }
 
     /* Subtle interactive cursor spotlight on light surfaces */
     .spotlight-card {
       position: relative;
       overflow: hidden;
     }
+
     .spotlight-card::before {
       content: "";
       position: absolute;
@@ -77,6 +93,7 @@
       opacity: 0;
       transition: opacity 0.3s ease;
     }
+
     .spotlight-card:hover::before {
       opacity: 1;
     }
@@ -88,18 +105,33 @@
 
     /* WhatsApp message pop animation */
     @keyframes msgPop {
-      0% { opacity: 0; transform: translateY(10px) scale(0.97); }
-      100% { opacity: 1; transform: translateY(0) scale(1); }
+      0% {
+        opacity: 0;
+        transform: translateY(10px) scale(0.97);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
     }
+
     .animate-msg-pop {
       animation: msgPop 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     }
 
     /* Hide scrollbar on horizontal pitch nav */
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
   </style>
 </head>
+
 <body class="bg-[#FAFAFA] text-slate-900 font-sans antialiased selection:bg-brand-100 selection:text-brand-900">
 
   <!-- =========================================================
@@ -109,25 +141,22 @@
     <!-- Top Brand & Direct Action Row -->
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
       <!-- Brand Wordmark -->
-      <a href="#overview" class="group flex items-center gap-2.5 focus:outline-none">
-        <div class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center shadow-sm group-hover:bg-brand-700 transition-colors">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 19C6.5 14 7 9 7 5" />
-            <path d="M16 5C15.5 10 15 15 14 19" />
-            <path d="M4 12.5C8.5 11.2 13.5 10.8 19.5 11.8" />
-            <path d="M18 16.5C19.5 16.5 20.5 15.2 20.5 13.8" />
-          </svg>
+      <a href="#overview" class="group flex items-center gap-3 focus:outline-none">
+        <div
+          class="w-11 h-11 rounded-xl bg-white border border-slate-200/80 flex items-center justify-center p-0.5 shadow-sm group-hover:border-brand-600/40 transition-colors shrink-0">
+          <img src="HarithGrowthLogo.png" alt="Harith Growth Logo" class="w-full h-full object-contain">
         </div>
         <div class="flex flex-col">
           <span class="text-xl leading-none tracking-tight text-slate-900 font-semibold">
             <span class="font-serif italic font-bold text-2xl text-brand-800 pr-0.5">Harith</span>Growth
           </span>
-          <span class="text-[10px] uppercase tracking-[0.18em] text-slate-500 font-medium mt-0.5">harithgrowth.com</span>
+          <span
+            class="text-[10px] uppercase tracking-[0.18em] text-slate-500 font-medium mt-0.5">harithgrowth.com</span>
         </div>
       </a>
-
       <!-- Pitch Mode Indicator Badge (Desktop) -->
-      <div class="hidden lg:flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200/80 text-xs font-medium text-brand-900">
+      <div
+        class="hidden lg:flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200/80 text-xs font-medium text-brand-900">
         <span class="w-2 h-2 rounded-full bg-brand-600 animate-pulse"></span>
         <span>Interactive Walkthrough Deck &bull; India &amp; Global</span>
       </div>
@@ -135,32 +164,46 @@
       <!-- Direct Call & Start Project CTAs -->
       <div class="flex items-center gap-2 sm:gap-3">
         <a href="tel:+918261056157"
-           class="inline-flex items-center gap-2 px-3 py-2 sm:px-3.5 rounded-xl text-xs sm:text-sm font-medium text-slate-700 bg-white border border-slate-200 hover:border-brand-600 hover:text-brand-800 transition-all shadow-2xs"
-           aria-label="Call Harith Growth at +91 82610 56157">
-          <svg class="w-4 h-4 text-brand-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          class="inline-flex items-center gap-2 px-3 py-2 sm:px-3.5 rounded-xl text-xs sm:text-sm font-medium text-slate-700 bg-white border border-slate-200 hover:border-brand-600 hover:text-brand-800 transition-all shadow-2xs"
+          aria-label="Call Harith Growth at +91 82610 56157">
+          <svg class="w-4 h-4 text-brand-700 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+              d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
           </svg>
           <span class="hidden sm:inline">+91 82610 56157</span>
           <span class="sm:hidden">Call</span>
         </a>
 
         <a href="#start-project"
-           class="magnetic-btn inline-flex items-center justify-center px-4 py-2 sm:px-5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 shadow-sm">
+          class="magnetic-btn inline-flex items-center justify-center px-4 py-2 sm:px-5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 shadow-sm">
           Start Project
         </a>
       </div>
-    </div> 
+    </div>
 
     <!-- Live Pitch Mode Quick-Jump Strip -->
     <div class="border-t border-slate-200/70 bg-white/85">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 sm:gap-2 py-2 overflow-x-auto no-scrollbar text-xs font-medium">
-        
-        <a href="#overview" data-nav="overview" class="pitch-nav-link px-3 py-1.5 rounded-lg bg-brand-800 text-white shrink-0 transition-colors">Overview</a>
-        <a href="#live-pos-demo" data-nav="live-pos-demo" class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">1. Live POS Demo</a>
-        <a href="#local-google-setup" data-nav="local-google-setup" class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">2. Local Google Setup</a>
-        <a href="#apparel-brand-story" data-nav="apparel-brand-story" class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">3. Apparel Brand Story</a>
-        <a href="#capabilities" data-nav="capabilities" class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">Capabilities</a>
-        <a href="#start-project" data-nav="start-project" class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">Start Project</a>
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-1.5 sm:gap-2 py-2 overflow-x-auto no-scrollbar text-xs font-medium">
+        <span class="text-[11px] uppercase tracking-wider text-slate-400 font-semibold mr-1.5 shrink-0">Pitch
+          Jump:</span>
+        <a href="#overview" data-nav="overview"
+          class="pitch-nav-link px-3 py-1.5 rounded-lg bg-brand-800 text-white shrink-0 transition-colors">Overview</a>
+        <a href="#live-pos-demo" data-nav="live-pos-demo"
+          class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">1.
+          Live POS Demo</a>
+        <a href="#local-google-setup" data-nav="local-google-setup"
+          class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">2.
+          Local Google Setup</a>
+        <a href="#apparel-brand-story" data-nav="apparel-brand-story"
+          class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">3.
+          Apparel Brand Story</a>
+        <a href="#capabilities" data-nav="capabilities"
+          class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">Capabilities</a>
+        <a href="#start-project" data-nav="start-project"
+          class="pitch-nav-link px-3 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 shrink-0 transition-colors">Start
+          Project</a>
       </div>
     </div>
   </header>
@@ -171,14 +214,17 @@
     ========================================================== -->
     <section id="overview" class="relative pt-12 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-200/80 overflow-hidden">
       <div class="pointer-events-none absolute inset-x-0 -top-24 -z-10 flex justify-center overflow-hidden">
-        <div class="w-[58rem] h-[26rem] rounded-full bg-gradient-to-tr from-brand-100/70 via-emerald-50/40 to-amber-50/40 blur-3xl"></div>
+        <div
+          class="w-[58rem] h-[26rem] rounded-full bg-gradient-to-tr from-brand-100/70 via-emerald-50/40 to-amber-50/40 blur-3xl">
+        </div>
       </div>
 
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <!-- Left Pitch Narrative -->
           <div class="lg:col-span-6 reveal">
-            <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs text-xs font-medium text-slate-700 mb-6">
+            <div
+              class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white border border-slate-200 shadow-2xs text-xs font-medium text-slate-700 mb-6">
               <span class="w-2 h-2 rounded-full bg-brand-600"></span>
               <span>Built for Mumbai &amp; Indian SMEs Scaling Globally</span>
             </div>
@@ -190,19 +236,25 @@
             </h1>
 
             <p class="mt-5 text-base sm:text-lg text-slate-600 leading-relaxed">
-              Whether you run a busy retail counter, a local service business, or an emerging clothing brand—<strong class="font-semibold text-slate-800">Harith Growth</strong> connects your software, WhatsApp billing, Google search visibility, and storefront into one reliable revenue engine.
+              Whether you run a busy retail counter, a local service business, or an emerging clothing brand—<strong
+                class="font-semibold text-slate-800">Harith Growth</strong> connects your software, WhatsApp billing,
+              Google search visibility, and storefront into one reliable revenue engine.
             </p>
 
             <!-- Action CTAs -->
             <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5">
               <a href="#live-pos-demo"
-                 class="magnetic-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-brand-800 hover:bg-brand-700 shadow-md">
+                class="magnetic-btn inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-white bg-brand-800 hover:bg-brand-700 shadow-md">
                 <span>Try Live Demos Below</span>
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 5v14" />
+                  <path d="m19 12-7 7-7-7" />
+                </svg>
               </a>
 
               <a href="#start-project"
-                 class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-slate-800 bg-white border border-slate-200 hover:border-brand-600 hover:text-brand-800 transition-all shadow-2xs">
+                class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl text-sm sm:text-base font-semibold text-slate-800 bg-white border border-slate-200 hover:border-brand-600 hover:text-brand-800 transition-all shadow-2xs">
                 <span>Book / Inquire Now</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -228,20 +280,23 @@
           <!-- Right Interactive Hero Visual Card: Before vs. After System Toggle -->
           <div class="lg:col-span-6 reveal reveal-delay-1">
             <div class="spotlight-card bg-white rounded-3xl border border-slate-200/90 shadow-card p-6 sm:p-8">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-200/80">
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-200/80">
                 <div>
-                  <span class="text-[11px] font-semibold uppercase tracking-[0.15em] text-slate-400">Interactive Comparison</span>
+                  <span class="text-[11px] font-semibold uppercase tracking-[0.15em] text-slate-400">Interactive
+                    Comparison</span>
                   <h2 class="text-base sm:text-lg font-bold text-slate-900">See the Operational Shift</h2>
                 </div>
 
                 <!-- Interactive Toggle Switch -->
-                <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 self-start sm:self-auto" role="tablist" aria-label="Before and After System Comparison">
+                <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 self-start sm:self-auto"
+                  role="tablist" aria-label="Before and After System Comparison">
                   <button type="button" id="heroToggleBefore" role="tab" aria-selected="false"
-                          class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 transition-all cursor-pointer">
+                    class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 transition-all cursor-pointer">
                     Manual &amp; Invisible
                   </button>
                   <button type="button" id="heroToggleAfter" role="tab" aria-selected="true"
-                          class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-800 text-white shadow-2xs transition-all cursor-pointer">
+                    class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-800 text-white shadow-2xs transition-all cursor-pointer">
                     Harith Connected
                   </button>
                 </div>
@@ -250,46 +305,69 @@
               <!-- Animated State Panel: AFTER (Default active for instant positive persuasion) -->
               <div id="heroPanelAfter" class="mt-6 space-y-4 transition-all duration-300">
                 <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-brand-50/70 border border-brand-200/80">
-                  <div class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center shrink-0 mt-0.5">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <div
+                    class="w-9 h-9 rounded-xl bg-brand-800 text-white flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <path
+                        d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                    </svg>
                   </div>
                   <div class="flex-1 min-w-0">
                     <div class="flex items-center justify-between gap-2">
                       <p class="text-sm font-bold text-slate-900">WhatsApp Digital Invoice Sent</p>
-                      <span class="px-2 py-0.5 rounded-full bg-brand-100 text-brand-900 text-[11px] font-semibold">Instant</span>
+                      <span
+                        class="px-2 py-0.5 rounded-full bg-brand-100 text-brand-900 text-[11px] font-semibold">Instant</span>
                     </div>
                     <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                      Customer receives branded receipt on WhatsApp at checkout; CRM saves buyer profile &amp; deducts bundle inventory automatically.
+                      Customer receives branded receipt on WhatsApp at checkout; CRM saves buyer profile &amp; deducts
+                      bundle inventory automatically.
                     </p>
                   </div>
                 </div>
 
                 <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-[#FAFAFA] border border-slate-200/90">
-                  <div class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0 mt-0.5">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                  <div
+                    class="w-9 h-9 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="11" cy="11" r="8" />
+                      <path d="m21 21-4.3-4.3" />
+                    </svg>
                   </div>
                   <div class="flex-1 min-w-0">
                     <div class="flex items-center justify-between gap-2">
                       <p class="text-sm font-bold text-slate-900">Local Google Discovery Active</p>
-                      <span class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-semibold">Inbound Calls</span>
+                      <span
+                        class="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-semibold">Inbound
+                        Calls</span>
                     </div>
                     <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                      Nearby high-intent searchers find your verified profile and call directly—before you spend a single rupee on ads.
+                      Nearby high-intent searchers find your verified profile and call directly—before you spend a
+                      single rupee on ads.
                     </p>
                   </div>
                 </div>
 
                 <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-[#FAFAFA] border border-slate-200/90">
-                  <div class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0 mt-0.5">
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>
+                  <div
+                    class="w-9 h-9 rounded-xl bg-slate-900 text-white flex items-center justify-center shrink-0 mt-0.5">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                      stroke-linecap="round" stroke-linejoin="round">
+                      <line x1="12" y1="20" x2="12" y2="10" />
+                      <line x1="18" y1="20" x2="18" y2="4" />
+                      <line x1="6" y1="20" x2="6" y2="16" />
+                    </svg>
                   </div>
                   <div class="flex-1 min-w-0">
                     <div class="flex items-center justify-between gap-2">
                       <p class="text-sm font-bold text-slate-900">1-Click Closing &amp; Live Phone Visibility</p>
-                      <span class="px-2 py-0.5 rounded-full bg-slate-200 text-slate-800 text-[11px] font-semibold">Zero Errors</span>
+                      <span class="px-2 py-0.5 rounded-full bg-slate-200 text-slate-800 text-[11px] font-semibold">Zero
+                        Errors</span>
                     </div>
                     <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                      Cash &amp; UPI totals reconcile in seconds at 9:30 PM, while your website and social brand convert online visitors.
+                      Cash &amp; UPI totals reconcile in seconds at 9:30 PM, while your website and social brand convert
+                      online visitors.
                     </p>
                   </div>
                 </div>
@@ -298,31 +376,40 @@
               <!-- Animated State Panel: BEFORE -->
               <div id="heroPanelBefore" class="hidden mt-6 space-y-4 transition-all duration-300">
                 <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-red-50/60 border border-red-200/80">
-                  <div class="w-9 h-9 rounded-xl bg-red-100 text-red-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">!</div>
+                  <div
+                    class="w-9 h-9 rounded-xl bg-red-100 text-red-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                    !</div>
                   <div>
                     <p class="text-sm font-bold text-slate-900">Paper Receipts &amp; Rush-Hour Bottlenecks</p>
                     <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                      Thermal paper costs, manual discount math errors, zero customer phone numbers saved, and 45+ minutes wasted tallying cash/UPI every night.
+                      Thermal paper costs, manual discount math errors, zero customer phone numbers saved, and 45+
+                      minutes wasted tallying cash/UPI every night.
                     </p>
                   </div>
                 </div>
 
                 <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-200/90">
-                  <div class="w-9 h-9 rounded-xl bg-slate-200 text-slate-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">?</div>
+                  <div
+                    class="w-9 h-9 rounded-xl bg-slate-200 text-slate-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                    ?</div>
                   <div>
                     <p class="text-sm font-bold text-slate-900">Invisible When Nearby Customers Search</p>
                     <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                      Great offline reputation, yet local buyers searching on Google call competitors because your local profile isn’t structured properly.
+                      Great offline reputation, yet local buyers searching on Google call competitors because your local
+                      profile isn’t structured properly.
                     </p>
                   </div>
                 </div>
 
                 <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-slate-50 border border-slate-200/90">
-                  <div class="w-9 h-9 rounded-xl bg-slate-200 text-slate-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">&times;</div>
+                  <div
+                    class="w-9 h-9 rounded-xl bg-slate-200 text-slate-700 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
+                    &times;</div>
                   <div>
                     <p class="text-sm font-bold text-slate-900">Generic Lookalike Storefront</p>
                     <p class="mt-1 text-xs text-slate-600 leading-relaxed">
-                      Visitors bounce because the brand looks identical to dozens of other sellers, forcing heavy discounting just to win an order.
+                      Visitors bounce because the brand looks identical to dozens of other sellers, forcing heavy
+                      discounting just to win an order.
                     </p>
                   </div>
                 </div>
@@ -340,14 +427,16 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <!-- Section Header -->
         <div class="max-w-3xl reveal">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200/80 text-xs font-semibold text-brand-800">
-            <span>Story 01 &bull; Retail POS &amp; WhatsApp Automation (pos.zayden.in)</span>
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-50 border border-brand-200/80 text-xs font-semibold text-brand-800">
+            <span>Story 01 &bull; Retail POS &amp; WhatsApp Automation</span>
           </div>
           <h2 class="mt-3 text-2xl sm:text-4xl font-bold tracking-tight text-slate-950">
             From Rush-Hour Counter Chaos to Instant WhatsApp Receipts
           </h2>
           <p class="mt-3.5 text-base text-slate-600 leading-relaxed">
-            Built for fragrance, attar, soap, and gift-bundle retailers—and adaptable to any multi-SKU retail counter. <strong class="text-slate-800 font-semibold">Tap items below to test a live checkout right now:</strong>
+            Built for fragrance, attar, soap, and gift-bundle retailers—and adaptable to any multi-SKU retail counter.
+            <strong class="text-slate-800 font-semibold">Tap items below to test a live checkout right now:</strong>
           </p>
         </div>
 
@@ -358,18 +447,21 @@
             <div class="flex flex-wrap items-center justify-between gap-2 pb-4 border-b border-slate-200/80">
               <div class="flex items-center gap-2.5">
                 <span class="w-2.5 h-2.5 rounded-full bg-brand-600"></span>
-                <span class="text-sm font-bold text-slate-900">Counter Terminal &bull; Zayden Fragrance Studio</span>
+                <span class="text-sm font-bold text-slate-900">POS Counter #1 &bull; Fragrance &amp; Retail
+                  Terminal</span>
               </div>
               <span class="text-xs font-medium text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200">
-                Cloud Sync: <strong class="text-brand-800">pos.zayden.in</strong>
+                <strong class="text-brand-800">Cloud POS — Multi-Branch Ready</strong>
               </span>
             </div>
 
             <!-- Live Stock Strip (Shows real-time bundle & unit deduction) -->
             <div class="mt-4 p-3.5 rounded-2xl bg-white border border-slate-200/80">
               <div class="flex items-center justify-between mb-2">
-                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Live Shelf &amp; Bundle Stock Monitor</span>
-                <span id="lowStockBadge" class="hidden px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-semibold">
+                <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Live Shelf &amp; Bundle
+                  Stock Monitor</span>
+                <span id="lowStockBadge"
+                  class="hidden px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-semibold">
                   Low Stock Alert Triggered
                 </span>
               </div>
@@ -380,7 +472,8 @@
 
             <!-- SKU Tap Buttons -->
             <div class="mt-5">
-              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2.5">1. Tap Products or Gift Bundles to Add</p>
+              <p class="text-xs font-semibold uppercase tracking-wider text-slate-500 mb-2.5">1. Tap Products or Gift
+                Bundles to Add</p>
               <div id="posSkuGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <!-- Populated dynamically by JS -->
               </div>
@@ -390,7 +483,8 @@
             <div class="mt-6 bg-white rounded-2xl border border-slate-200/90 p-4 sm:p-5">
               <div class="flex items-center justify-between pb-3 border-b border-slate-100">
                 <span class="text-sm font-bold text-slate-900">Current Counter Bill</span>
-                <button type="button" id="clearCartBtn" class="text-xs font-medium text-slate-500 hover:text-red-600 transition-colors cursor-pointer">
+                <button type="button" id="clearCartBtn"
+                  class="text-xs font-medium text-slate-500 hover:text-red-600 transition-colors cursor-pointer">
                   Clear Cart
                 </button>
               </div>
@@ -409,10 +503,12 @@
 
                 <!-- UPI / Cash Toggle -->
                 <div class="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl border border-slate-200/80">
-                  <button type="button" data-pay="UPI" class="pay-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-800 text-white transition-all cursor-pointer">
+                  <button type="button" data-pay="UPI"
+                    class="pay-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold bg-brand-800 text-white transition-all cursor-pointer">
                     UPI Scan
                   </button>
-                  <button type="button" data-pay="Cash" class="pay-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-all cursor-pointer">
+                  <button type="button" data-pay="Cash"
+                    class="pay-mode-btn px-3.5 py-1.5 rounded-lg text-xs font-semibold text-slate-600 hover:text-slate-900 transition-all cursor-pointer">
                     Cash
                   </button>
                 </div>
@@ -421,21 +517,27 @@
               <!-- Instant CRM Customer Input -->
               <div class="mt-4 pt-4 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label for="posCustName" class="block text-[11px] font-semibold text-slate-600 mb-1">Customer Name (Auto-CRM)</label>
-                  <input type="text" id="posCustName" value="Rohan Mehta"
-                         class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-slate-900 focus:outline-none focus:border-brand-700" />
+                  <label for="posCustName" class="block text-[11px] font-semibold text-slate-600 mb-1">Customer Name
+                    (Auto-CRM)</label>
+                  <input type="text" id="posCustName" value="" placeholder="Enter customer name"
+                    class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-brand-700" />
                 </div>
                 <div>
-                  <label for="posCustPhone" class="block text-[11px] font-semibold text-slate-600 mb-1">Customer WhatsApp Number</label>
-                  <input type="tel" id="posCustPhone" value="+91 98201 44510"
-                         class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-slate-900 focus:outline-none focus:border-brand-700" />
+                  <label for="posCustPhone" class="block text-[11px] font-semibold text-slate-600 mb-1">Customer
+                    WhatsApp Number</label>
+                  <input type="tel" id="posCustPhone" value="" placeholder="+91 82610 56157"
+                    class="w-full px-3 py-2 rounded-xl border border-slate-300 text-xs sm:text-sm text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-brand-700" />
                 </div>
               </div>
 
               <!-- Complete Checkout CTA -->
               <button type="button" id="completePosCheckoutBtn"
-                      class="mt-4 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 active:scale-[0.99] transition-all shadow-sm cursor-pointer">
-                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                class="mt-4 w-full inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 active:scale-[0.99] transition-all shadow-sm cursor-pointer">
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
                 <span>Complete Checkout &amp; Send WhatsApp Invoice</span>
               </button>
             </div>
@@ -448,11 +550,16 @@
               <!-- Phone Top Notch Bar -->
               <div class="bg-[#075E54] text-white rounded-t-[1.6rem] px-4 py-3 flex items-center justify-between">
                 <div class="flex items-center gap-2.5">
-                  <div class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center font-serif italic font-bold text-base">Z</div>
+                  <div
+                    class="w-8 h-8 rounded-full bg-white/15 flex items-center justify-center font-serif italic font-bold text-base">
+                    P</div>
                   <div>
                     <div class="flex items-center gap-1">
-                      <span class="text-xs font-bold">Zayden Perfumes &amp; Attars</span>
-                      <svg class="w-3.5 h-3.5 text-emerald-300" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z"/></svg>
+                      <span class="text-xs font-bold">POS Counter #1 &bull; Perfumes &amp; Attars</span>
+                      <svg class="w-3.5 h-3.5 text-emerald-300" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                          d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm-1.9 14.7L6 12.6l1.5-1.5 2.6 2.6 6.4-6.4 1.5 1.5-7.9 7.9z" />
+                      </svg>
                     </div>
                     <span class="text-[10px] text-emerald-100 block">Meta WhatsApp Cloud API &bull; Verified</span>
                   </div>
@@ -461,16 +568,19 @@
               </div>
 
               <!-- WhatsApp Chat Canvas -->
-              <div id="whatsappChatCanvas" class="bg-[#ECE5DD] p-4 min-h-[260px] rounded-b-[1.6rem] flex flex-col justify-between space-y-3">
-                <div id="waReceiptBubble" class="bg-white rounded-2xl rounded-tl-none p-3.5 shadow-2xs text-xs text-slate-800 space-y-2 animate-msg-pop">
+              <div id="whatsappChatCanvas"
+                class="bg-[#ECE5DD] p-4 min-h-[260px] rounded-b-[1.6rem] flex flex-col justify-between space-y-3">
+                <div id="waReceiptBubble"
+                  class="bg-white rounded-2xl rounded-tl-none p-3.5 shadow-2xs text-xs text-slate-800 space-y-2 animate-msg-pop">
                   <div class="flex items-center justify-between border-b border-slate-100 pb-1.5">
                     <span class="font-bold text-brand-800">DIGITAL TAX INVOICE</span>
                     <span id="waInvoiceId" class="text-[10px] text-slate-400 font-mono">#INV-1042</span>
                   </div>
                   <p id="waGreeting" class="text-slate-700">
-                    Hi <strong>Rohan Mehta</strong>, thank you for visiting! Here is your instant receipt:
+                    Hi <strong>Valued Customer</strong>, thank you for visiting! Here is your instant receipt:
                   </p>
-                  <div id="waItemsSummary" class="bg-slate-50 rounded-xl p-2.5 space-y-1 text-[11px] text-slate-700 font-medium">
+                  <div id="waItemsSummary"
+                    class="bg-slate-50 rounded-xl p-2.5 space-y-1 text-[11px] text-slate-700 font-medium">
                     <div class="flex justify-between"><span>1x Royal Woody Oud 12ml</span><span>₹650</span></div>
                     <div class="flex justify-between"><span>1x Artisan Rose Soap</span><span>₹220</span></div>
                   </div>
@@ -479,12 +589,14 @@
                     <span id="waTotalAmount" class="text-sm text-brand-800">₹870</span>
                   </div>
                   <p class="text-[10px] text-slate-500 pt-1 border-t border-slate-100">
-                    Scent Note Saved: <em>Woody Oud &amp; Rose</em> &bull; Reply <strong>REFILL</strong> anytime for doorstep delivery.
+                    Scent Note Saved: <em>Woody Oud &amp; Rose</em> &bull; Reply <strong>REFILL</strong> anytime for
+                    doorstep delivery.
                   </p>
                 </div>
 
                 <div class="text-center">
-                  <span class="inline-block px-3 py-1 rounded-full bg-white/80 text-[10px] font-medium text-slate-600 shadow-2xs">
+                  <span
+                    class="inline-block px-3 py-1 rounded-full bg-white/80 text-[10px] font-medium text-slate-600 shadow-2xs">
                     Zero thermal paper waste &bull; Customer saved to CRM automatically
                   </span>
                 </div>
@@ -495,7 +607,8 @@
             <div class="bg-[#FAFAFA] rounded-2xl border border-slate-200/90 p-4 sm:p-5 max-w-md mx-auto">
               <div class="flex items-center justify-between mb-3">
                 <span class="text-xs font-bold text-slate-900">1-Click Day-End Reconciliation</span>
-                <span class="text-[11px] font-semibold text-brand-800 bg-brand-50 px-2 py-0.5 rounded-md">Live Counter Tally</span>
+                <span class="text-[11px] font-semibold text-brand-800 bg-brand-50 px-2 py-0.5 rounded-md">Live Counter
+                  Tally</span>
               </div>
               <div class="grid grid-cols-3 gap-2.5 text-center">
                 <div class="bg-white p-2.5 rounded-xl border border-slate-200/70">
@@ -519,22 +632,27 @@
         <div class="mt-12 bg-[#FAFAFA] rounded-3xl border border-slate-200/90 p-6 sm:p-8 reveal">
           <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-slate-200/80">
             <div>
-              <span class="text-xs font-semibold uppercase tracking-wider text-brand-700">Complete POS &amp; Retail Architecture</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-brand-700">Complete POS &amp; Retail
+                Architecture</span>
               <h3 class="text-lg sm:text-xl font-bold text-slate-900 mt-0.5">Explore Every Layer of the System</h3>
             </div>
 
             <!-- Interactive Pillar Tabs -->
             <div class="flex flex-wrap gap-2" role="tablist">
-              <button type="button" data-pos-tab="features" class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-brand-800 text-white transition-all cursor-pointer">
+              <button type="button" data-pos-tab="features"
+                class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-brand-800 text-white transition-all cursor-pointer">
                 1. Core Counter Features
               </button>
-              <button type="button" data-pos-tab="benefits" class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
+              <button type="button" data-pos-tab="benefits"
+                class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
                 2. Direct Store Benefits
               </button>
-              <button type="button" data-pos-tab="growth" class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
+              <button type="button" data-pos-tab="growth"
+                class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
                 3. Growth Opportunities
               </button>
-              <button type="button" data-pos-tab="joys" class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
+              <button type="button" data-pos-tab="joys"
+                class="pos-detail-tab px-3.5 py-2 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
                 4. Everyday Joys
               </button>
             </div>
@@ -544,89 +662,109 @@
           <div id="posTab-features" class="pos-tab-panel mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Fast Billing &amp; Barcode/SKU Checkout</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Instant item lookup for perfumes, attars, soaps, and curated bundles with quick discount and GST handling.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Instant item lookup for perfumes, attars, soaps,
+                and curated bundles with quick discount and GST handling.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Automated WhatsApp Receipts</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Direct Meta WhatsApp Cloud API integration sends digital invoices and order confirmations straight to the customer's phone upon checkout.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Direct Meta WhatsApp Cloud API integration sends
+                digital invoices and order confirmations straight to the customer's phone upon checkout.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Built-in Customer CRM</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Captures customer names, phone numbers, and purchase history at the counter automatically without slowing down the queue.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Captures customer names, phone numbers, and
+                purchase history at the counter automatically without slowing down the queue.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Real-Time Inventory &amp; Stock Alerts</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Automatically deducts sold items—including individual units inside gift bundles—and flags low-stock fragrances before they run out.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Automatically deducts sold items—including
+                individual units inside gift bundles—and flags low-stock fragrances before they run out.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Omnichannel Sync</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Connects counter sales with online orders so inventory levels and customer profiles remain unified in one place.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Connects counter sales with online orders so
+                inventory levels and customer profiles remain unified in one place.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Daily Sales &amp; Margin Analytics</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">One-click end-of-day cash/UPI reconciliation, top-selling fragrance tracking, and clear profit margin reports.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">One-click end-of-day cash/UPI reconciliation,
+                top-selling fragrance tracking, and clear profit margin reports.</p>
             </div>
           </div>
 
-          <div id="posTab-benefits" class="pos-tab-panel hidden mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div id="posTab-benefits"
+            class="pos-tab-panel hidden mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Zero Paper Waste &amp; Lower Costs</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Digital WhatsApp receipts eliminate recurring thermal paper roll expenses and printer maintenance headaches.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Digital WhatsApp receipts eliminate recurring
+                thermal paper roll expenses and printer maintenance headaches.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Zero Billing Errors</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Pre-set bundle pricing and automatic tax/discount calculations remove manual math mistakes during rush hours.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Pre-set bundle pricing and automatic tax/discount
+                calculations remove manual math mistakes during rush hours.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Instant Day-End Closing</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Cash and UPI totals reconcile in seconds instead of spending an hour counting paper receipts at closing time.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Cash and UPI totals reconcile in seconds instead
+                of spending an hour counting paper receipts at closing time.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Tighter Stock Control</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Eliminates surprise stockouts on best-selling attars and prevents slow-moving dead stock from tying up cash.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Eliminates surprise stockouts on best-selling
+                attars and prevents slow-moving dead stock from tying up cash.</p>
             </div>
           </div>
 
-          <div id="posTab-growth" class="pos-tab-panel hidden mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div id="posTab-growth"
+            class="pos-tab-panel hidden mt-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Direct WhatsApp Retargeting</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Every counter sale builds a verified WhatsApp customer list for festive bundle offers, new attar launches, and refill reminders.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Every counter sale builds a verified WhatsApp
+                customer list for festive bundle offers, new attar launches, and refill reminders.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Data-Driven Bundle Creation</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Purchase history reveals which perfumes and soaps customers frequently buy together so you can design higher-margin combos.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Purchase history reveals which perfumes and soaps
+                customers frequently buy together so you can design higher-margin combos.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Franchise-Ready Operations</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Standardized cloud billing (like pos.zayden.in) makes opening a second branch or onboarding franchise partners plug-and-play.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Standardized Cloud POS billing makes opening a
+                second branch or onboarding franchise partners plug-and-play with centralized monitoring.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Higher Repeat Visits</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Tracking a buyer’s favorite scent notes lets staff offer tailored recommendations that naturally boost repeat visits.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Tracking a buyer’s favorite scent notes lets
+                staff offer tailored recommendations that naturally boost repeat visits.</p>
             </div>
           </div>
 
           <div id="posTab-joys" class="pos-tab-panel hidden mt-6 grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">A Modern, Premium Brand Impression</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Sending an instant, branded WhatsApp invoice right after a fragrance purchase feels sleek, trustworthy, and memorable.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Sending an instant, branded WhatsApp invoice
+                right after a fragrance purchase feels sleek, trustworthy, and memorable.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Stress-Free Rush Hours</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Smooth, clutter-free counter workflows keep staff calm and focused on helping customers test scents instead of wrestling with clunky billing.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Smooth, clutter-free counter workflows keep staff
+                calm and focused on helping customers test scents instead of wrestling with clunky billing.</p>
             </div>
             <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
               <h4 class="text-sm font-bold text-slate-900">Peace of Mind Anywhere</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Checking live store sales, inventory levels, and daily revenue from your phone gives complete operational freedom.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Checking live store sales, inventory levels, and
+                daily revenue from your phone gives complete operational freedom.</p>
             </div>
           </div>
 
-          <div class="mt-6 pt-5 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div
+            class="mt-6 pt-5 border-t border-slate-200/80 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <p class="text-xs sm:text-sm text-slate-600">
               Want a custom POS, WhatsApp receipt flow, or retail CRM tailored to your store?
             </p>
             <a href="#start-project" data-service="Custom CRM & POS Software" data-biz="Retail"
-               class="prefill-trigger inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 transition-colors shrink-0">
+              class="prefill-trigger inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 transition-colors shrink-0">
               <span>Discuss Custom POS For My Store &rarr;</span>
             </a>
           </div>
@@ -642,33 +780,40 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
           <!-- Left Narrative -->
           <div class="lg:col-span-5 reveal">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-300/60 text-xs font-semibold text-amber-900">
+            <div
+              class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100/80 border border-amber-300/60 text-xs font-semibold text-amber-900">
               <span>Story 02 &bull; Local Google Search Visibility</span>
             </div>
             <h2 class="mt-3 text-2xl sm:text-4xl font-bold tracking-tight text-slate-950 leading-tight">
               When Nearby Mumbai Buyers Search, Make Sure Your Phone Rings First
             </h2>
             <p class="mt-4 text-base text-slate-600 leading-relaxed">
-              Many reliable local businesses deliver great offline work—yet receive zero digital inquiries because their Google Business presence is incomplete, unverified, or poorly structured.
+              Many reliable local businesses deliver great offline work—yet receive zero digital inquiries because their
+              Google Business presence is incomplete, unverified, or poorly structured.
             </p>
             <p class="mt-3 text-sm sm:text-base text-slate-600 leading-relaxed">
-              Before spending a single rupee on paid ads, a foundational Google search &amp; local profile setup puts your business directly in front of high-intent buyers searching nearby.
+              Before spending a single rupee on paid ads, a foundational Google search &amp; local profile setup puts
+              your business directly in front of high-intent buyers searching nearby.
             </p>
 
             <!-- Search Query Scenario Pills -->
             <div class="mt-6">
-              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 block mb-2">Select a Local Search Scenario:</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500 block mb-2">Select a Local
+                Search Scenario:</span>
               <div class="flex flex-wrap gap-2" id="googleScenarioPills">
-                <button type="button" data-query="emergency AC repair near Andheri West" data-bizname="Apex Cooling &amp; Appliance Care" data-cat="HVAC &amp; AC Repair Service"
-                        class="google-scenario-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-800 text-white transition-all cursor-pointer">
+                <button type="button" data-query="emergency AC repair near Andheri West"
+                  data-bizname="Apex Cooling &amp; Appliance Care" data-cat="HVAC &amp; AC Repair Service"
+                  class="google-scenario-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-brand-800 text-white transition-all cursor-pointer">
                   AC Repair (Andheri)
                 </button>
-                <button type="button" data-query="dental &amp; skin clinic near Borivali" data-bizname="Arogya Care Dental &amp; Skin" data-cat="Healthcare &amp; Wellness Clinic"
-                        class="google-scenario-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
+                <button type="button" data-query="dental &amp; skin clinic near Borivali"
+                  data-bizname="Arogya Care Dental &amp; Skin" data-cat="Healthcare &amp; Wellness Clinic"
+                  class="google-scenario-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
                   Clinic (Borivali)
                 </button>
-                <button type="button" data-query="modular kitchen &amp; interior contractor Mumbai" data-bizname="VastuCraft Interiors &amp; Turnkey" data-cat="Interior Design &amp; Contracting"
-                        class="google-scenario-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
+                <button type="button" data-query="modular kitchen &amp; interior contractor Mumbai"
+                  data-bizname="VastuCraft Interiors &amp; Turnkey" data-cat="Interior Design &amp; Contracting"
+                  class="google-scenario-btn px-3 py-1.5 rounded-xl text-xs font-semibold bg-white text-slate-700 border border-slate-200 hover:border-brand-600 transition-all cursor-pointer">
                   Interior Contractor
                 </button>
               </div>
@@ -676,7 +821,7 @@
 
             <div class="mt-7">
               <a href="#start-project" data-service="SEO (Local & Global Search Visibility)" data-biz="Local Service"
-                 class="prefill-trigger inline-flex items-center gap-2 text-sm font-bold text-brand-800 hover:text-brand-700">
+                class="prefill-trigger inline-flex items-center gap-2 text-sm font-bold text-brand-800 hover:text-brand-700">
                 <span>Fix My Local Google Visibility First &rarr;</span>
               </a>
             </div>
@@ -686,19 +831,27 @@
           <div class="lg:col-span-7 reveal reveal-delay-1">
             <div class="bg-white rounded-3xl border border-slate-200/90 shadow-card p-5 sm:p-8">
               <!-- Toggle Switch: Before vs After Basic Google Setup -->
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-200/80">
-                <div class="flex items-center gap-2 bg-slate-100 px-3.5 py-2 rounded-xl border border-slate-200/80 flex-1">
-                  <svg class="w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-                  <span id="googleSearchBarText" class="text-xs sm:text-sm font-medium text-slate-800 truncate">emergency AC repair near Andheri West</span>
+              <div
+                class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 border-b border-slate-200/80">
+                <div
+                  class="flex items-center gap-2 bg-slate-100 px-3.5 py-2 rounded-xl border border-slate-200/80 flex-1">
+                  <svg class="w-4 h-4 text-slate-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8" />
+                    <path d="m21 21-4.3-4.3" />
+                  </svg>
+                  <span id="googleSearchBarText"
+                    class="text-xs sm:text-sm font-medium text-slate-800 truncate">emergency AC repair near Andheri
+                    West</span>
                 </div>
 
                 <div class="inline-flex p-1 rounded-xl bg-slate-100 border border-slate-200/80 shrink-0">
                   <button type="button" id="googleToggleBefore"
-                          class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 transition-all cursor-pointer">
+                    class="px-3 py-1.5 rounded-lg text-xs font-semibold text-slate-600 transition-all cursor-pointer">
                     Before Setup
                   </button>
                   <button type="button" id="googleToggleAfter"
-                          class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-800 text-white shadow-2xs transition-all cursor-pointer">
+                    class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-800 text-white shadow-2xs transition-all cursor-pointer">
                     After Harith Setup
                   </button>
                 </div>
@@ -709,13 +862,17 @@
                 <div class="p-5 rounded-2xl bg-brand-50/50 border-2 border-brand-600/40 relative">
                   <div class="flex flex-wrap items-start justify-between gap-2">
                     <div>
-                      <span class="inline-block px-2 py-0.5 rounded bg-brand-800 text-white text-[10px] font-bold uppercase tracking-wider mb-1.5">
+                      <span
+                        class="inline-block px-2 py-0.5 rounded bg-brand-800 text-white text-[10px] font-bold uppercase tracking-wider mb-1.5">
                         Top Local Discovery Result
                       </span>
-                      <h3 id="googleBizTitle" class="text-lg font-bold text-slate-950">Apex Cooling &amp; Appliance Care</h3>
-                      <p id="googleBizCat" class="text-xs text-slate-600 mt-0.5">HVAC &amp; AC Repair Service &bull; Open Now &bull; Fast Same-Day Dispatch</p>
+                      <h3 id="googleBizTitle" class="text-lg font-bold text-slate-950">Apex Cooling &amp; Appliance Care
+                      </h3>
+                      <p id="googleBizCat" class="text-xs text-slate-600 mt-0.5">HVAC &amp; AC Repair Service &bull;
+                        Open Now &bull; Fast Same-Day Dispatch</p>
                     </div>
-                    <div class="flex items-center gap-1 bg-white px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-bold text-slate-900">
+                    <div
+                      class="flex items-center gap-1 bg-white px-2.5 py-1 rounded-lg border border-slate-200 text-xs font-bold text-slate-900">
                       <span class="text-amber-500">&#9733;</span>
                       <span>4.9</span>
                       <span class="text-slate-400 font-normal">(Verified)</span>
@@ -724,14 +881,20 @@
 
                   <!-- Action Buttons Mirroring Google Local Search -->
                   <div class="mt-4 flex flex-wrap gap-2.5">
-                    <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-800 text-white text-xs font-semibold">
-                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    <span
+                      class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand-800 text-white text-xs font-semibold">
+                      <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                        <path
+                          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
                       Direct Call Tap
                     </span>
-                    <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-semibold">
+                    <span
+                      class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-semibold">
                       WhatsApp Inquiry
                     </span>
-                    <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-semibold">
+                    <span
+                      class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-white border border-slate-200 text-slate-800 text-xs font-semibold">
                       Service Menu &amp; Photos
                     </span>
                   </div>
@@ -743,7 +906,8 @@
                     <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping shrink-0"></span>
                     <div>
                       <p class="text-xs font-bold text-emerald-300">Organic Inbound Lead &bull; ₹0 Ad Spend</p>
-                      <p class="text-xs text-slate-300 mt-0.5">Prospect tapped "Call" directly from local Google search results.</p>
+                      <p class="text-xs text-slate-300 mt-0.5">Prospect tapped "Call" directly from local Google search
+                        results.</p>
                     </div>
                   </div>
                   <span class="text-[11px] font-semibold bg-white/10 px-2.5 py-1 rounded-lg shrink-0">High Intent</span>
@@ -755,12 +919,14 @@
                 <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200 opacity-75">
                   <span class="text-[10px] font-bold uppercase text-slate-400">Competitor #1 (Appears Above You)</span>
                   <h4 class="text-sm font-bold text-slate-800 mt-0.5">Citywide Quick Services</h4>
-                  <p class="text-xs text-slate-500 mt-1">Captures the customer call simply because their Google category, service keywords, and hours are properly configured.</p>
+                  <p class="text-xs text-slate-500 mt-1">Captures the customer call simply because their Google
+                    category, service keywords, and hours are properly configured.</p>
                 </div>
                 <div class="p-4 rounded-2xl bg-red-50/60 border border-red-200/80">
                   <p class="text-xs font-bold text-red-800">Your Business Status: Missing or Buried on Page 2</p>
                   <p class="text-xs text-slate-600 mt-1">
-                    Without structured service keywords, service-area signals, and clean profile verification, nearby customers never know you exist.
+                    Without structured service keywords, service-area signals, and clean profile verification, nearby
+                    customers never know you exist.
                   </p>
                 </div>
               </div>
@@ -776,32 +942,38 @@
     <section id="apparel-brand-story" class="py-16 sm:py-24 bg-white border-b border-slate-200/80">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="max-w-3xl reveal">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-800">
+          <div
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-slate-100 border border-slate-200 text-xs font-semibold text-slate-800">
             <span>Story 03 &bull; Emerging Apparel &amp; D2C Startups</span>
           </div>
           <h2 class="mt-3 text-2xl sm:text-4xl font-bold tracking-tight text-slate-950">
             Standing Out in India’s Crowded Clothing Market Without Endless Discounting
           </h2>
           <p class="mt-3.5 text-base text-slate-600 leading-relaxed">
-            Hundreds of new clothing labels launch every month using identical templates and generic ads—forcing them into margin-killing price wars. Toggle below to see how editorial storytelling, curated drop UX, and conversion architecture turn a startup into a remembered label:
+            Hundreds of new clothing labels launch every month using identical templates and generic ads—forcing them
+            into margin-killing price wars. Toggle below to see how editorial storytelling, curated drop UX, and
+            conversion architecture turn a startup into a remembered label:
           </p>
         </div>
 
         <!-- Interactive Switcher Card -->
-        <div class="mt-10 bg-[#FAFAFA] rounded-3xl border border-slate-200/90 p-5 sm:p-8 shadow-soft reveal reveal-delay-1">
-          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200/80">
+        <div
+          class="mt-10 bg-[#FAFAFA] rounded-3xl border border-slate-200/90 p-5 sm:p-8 shadow-soft reveal reveal-delay-1">
+          <div
+            class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-200/80">
             <div>
-              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Storefront &amp; Brand Psychology Comparison</span>
+              <span class="text-xs font-semibold uppercase tracking-wider text-slate-500">Storefront &amp; Brand
+                Psychology Comparison</span>
               <h3 class="text-lg font-bold text-slate-900 mt-0.5">Compare Customer First Impression</h3>
             </div>
 
             <div class="inline-flex p-1 rounded-xl bg-white border border-slate-200 self-start sm:self-auto">
               <button type="button" id="apparelToggleGeneric"
-                      class="px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 transition-all cursor-pointer">
+                class="px-3.5 py-2 rounded-lg text-xs font-semibold text-slate-600 transition-all cursor-pointer">
                 Generic Lookalike Store
               </button>
               <button type="button" id="apparelToggleSignature"
-                      class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-brand-800 text-white shadow-2xs transition-all cursor-pointer">
+                class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-brand-800 text-white shadow-2xs transition-all cursor-pointer">
                 Harith Signature Brand Experience
               </button>
             </div>
@@ -813,14 +985,17 @@
             <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200/90 p-5 sm:p-6 shadow-2xs">
               <div class="flex items-center justify-between border-b border-slate-100 pb-3">
                 <span class="font-serif italic text-xl font-bold text-slate-900">Kora &amp; Loom — Drop 04</span>
-                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-brand-50 text-brand-800">Handloom Street-Tailored</span>
+                <span class="text-[11px] font-semibold px-2.5 py-1 rounded-full bg-brand-50 text-brand-800">Handloom
+                  Street-Tailored</span>
               </div>
 
               <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-4 items-center">
                 <!-- Stylized SVG Fabric / Editorial Silhouette Card (Zero external image dependency) -->
-                <div class="rounded-2xl bg-gradient-to-br from-stone-100 via-amber-50/70 to-emerald-50/60 border border-stone-200/80 p-5 flex flex-col justify-between h-48">
+                <div
+                  class="rounded-2xl bg-gradient-to-br from-stone-100 via-amber-50/70 to-emerald-50/60 border border-stone-200/80 p-5 flex flex-col justify-between h-48">
                   <div class="flex items-center justify-between">
-                    <span class="text-[10px] uppercase tracking-widest font-semibold text-stone-500">Limited Batch &bull; 120 Pcs</span>
+                    <span class="text-[10px] uppercase tracking-widest font-semibold text-stone-500">Limited Batch
+                      &bull; 120 Pcs</span>
                     <span class="w-2 h-2 rounded-full bg-brand-700"></span>
                   </div>
                   <div class="my-auto text-center">
@@ -835,10 +1010,13 @@
 
                 <!-- High-Conviction Product Story & 1-Tap Checkout -->
                 <div class="space-y-3">
-                  <span class="text-[11px] font-semibold uppercase tracking-wider text-brand-700">Why Customers Buy Full Price</span>
-                  <h4 class="text-base font-bold text-slate-900 leading-snug">Story-First Craft + Frictionless Mobile Checkout</h4>
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-brand-700">Why Customers Buy Full
+                    Price</span>
+                  <h4 class="text-base font-bold text-slate-900 leading-snug">Story-First Craft + Frictionless Mobile
+                    Checkout</h4>
                   <p class="text-xs text-slate-600 leading-relaxed">
-                    Instead of competing on "FLAT 50% OFF", the storefront highlights fabric origin, fit guide clarity, and 1-tap UPI/WhatsApp order updates.
+                    Instead of competing on "FLAT 50% OFF", the storefront highlights fabric origin, fit guide clarity,
+                    and 1-tap UPI/WhatsApp order updates.
                   </p>
                   <div class="pt-1 flex flex-wrap gap-1.5 text-[11px] font-medium text-slate-700">
                     <span class="px-2.5 py-1 rounded-lg bg-slate-100">Instagram Reel &rarr; Product Deep-Link</span>
@@ -852,19 +1030,22 @@
             <div class="lg:col-span-5 space-y-3.5">
               <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
                 <h4 class="text-sm font-bold text-slate-900">1. Distinct Visual Positioning</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Custom editorial typography and cohesive social-to-web art direction make your label immediately recognizable in crowded feeds.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Custom editorial typography and cohesive
+                  social-to-web art direction make your label immediately recognizable in crowded feeds.</p>
               </div>
               <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
                 <h4 class="text-sm font-bold text-slate-900">2. Higher Full-Price Conversion</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Clear sizing confidence, fabric storytelling, and fast mobile page speed lift checkout completion without eroding margins.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Clear sizing confidence, fabric storytelling, and
+                  fast mobile page speed lift checkout completion without eroding margins.</p>
               </div>
               <div class="bg-white p-4 rounded-2xl border border-slate-200/80">
                 <h4 class="text-sm font-bold text-slate-900">3. Repeat Drop Retention</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Automated WhatsApp &amp; social drop alerts bring past buyers back every time a new capsule collection launches.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Automated WhatsApp &amp; social drop alerts bring
+                  past buyers back every time a new capsule collection launches.</p>
               </div>
               <div class="pt-1">
                 <a href="#start-project" data-service="Web Development" data-biz="Clothing & D2C"
-                   class="prefill-trigger inline-flex items-center justify-center w-full sm:w-auto px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 transition-colors">
+                  class="prefill-trigger inline-flex items-center justify-center w-full sm:w-auto px-5 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 transition-colors">
                   <span>Build a Standout Apparel Brand &rarr;</span>
                 </a>
               </div>
@@ -876,17 +1057,20 @@
             <div class="bg-white p-5 rounded-2xl border border-red-200/80">
               <span class="text-xs font-bold text-red-700">Problem 01</span>
               <h4 class="text-sm font-bold text-slate-900 mt-1">Forgettable Cloned Layout</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Looks identical to 50 other drop-shipped stores—shoppers feel zero brand trust and hesitate to pay online.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Looks identical to 50 other drop-shipped
+                stores—shoppers feel zero brand trust and hesitate to pay online.</p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-red-200/80">
               <span class="text-xs font-bold text-red-700">Problem 02</span>
               <h4 class="text-sm font-bold text-slate-900 mt-1">Heavy Ad Spend, Leaky Funnel</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Instagram traffic lands on slow product pages with confusing sizing and abandons cart before UPI checkout.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Instagram traffic lands on slow product pages
+                with confusing sizing and abandons cart before UPI checkout.</p>
             </div>
             <div class="bg-white p-5 rounded-2xl border border-red-200/80">
               <span class="text-xs font-bold text-red-700">Problem 03</span>
               <h4 class="text-sm font-bold text-slate-900 mt-1">Trapped in Discount Wars</h4>
-              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Without brand identity or repeat buyer loops, every sale requires another paid ad impression.</p>
+              <p class="mt-1.5 text-xs text-slate-600 leading-relaxed">Without brand identity or repeat buyer loops,
+                every sale requires another paid ad impression.</p>
             </div>
           </div>
         </div>
@@ -910,19 +1094,27 @@
 
         <div class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
           <!-- 1. Web Development -->
-          <article class="lg:col-span-2 spotlight-card reveal bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
+          <article
+            class="lg:col-span-2 spotlight-card reveal bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              <div
+                class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" />
+                  <line x1="8" y1="21" x2="16" y2="21" />
+                  <line x1="12" y1="17" x2="12" y2="21" />
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-slate-900">Web Development</h3>
               <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-                High-speed, mobile-first websites and custom web applications engineered for conversion, brand authority, and seamless UPI/online checkout.
+                High-speed, mobile-first websites and custom web applications engineered for conversion, brand
+                authority, and seamless UPI/online checkout.
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100">
               <a href="#start-project" data-service="Web Development"
-                 class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
+                class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
                 <span>Discuss This For My Business</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -930,19 +1122,27 @@
           </article>
 
           <!-- 2. Custom CRM & POS Software -->
-          <article class="lg:col-span-2 spotlight-card reveal reveal-delay-1 bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
+          <article
+            class="lg:col-span-2 spotlight-card reveal reveal-delay-1 bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              <div
+                class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-slate-900">Custom CRM &amp; POS Software</h3>
               <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-                Tailored retail POS billing, inventory &amp; bundle tracking, and custom CRM systems built around your exact sales counter and operations.
+                Tailored retail POS billing, inventory &amp; bundle tracking, and custom CRM systems built around your
+                exact sales counter and operations.
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100">
               <a href="#start-project" data-service="Custom CRM & POS Software"
-                 class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
+                class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
                 <span>Discuss This For My Business</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -950,19 +1150,33 @@
           </article>
 
           <!-- 3. AI Automation -->
-          <article class="lg:col-span-2 spotlight-card reveal reveal-delay-2 bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
+          <article
+            class="lg:col-span-2 spotlight-card reveal reveal-delay-2 bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4"/><path d="m16.2 7.8 2.9-2.9"/><path d="M18 12h4"/><path d="m16.2 16.2 2.9 2.9"/><path d="M12 18v4"/><path d="m4.9 19.1 2.9-2.9"/><path d="M2 12h4"/><path d="m4.9 4.9 2.9 2.9"/><circle cx="12" cy="12" r="3"/></svg>
+              <div
+                class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4" />
+                  <path d="m16.2 7.8 2.9-2.9" />
+                  <path d="M18 12h4" />
+                  <path d="m16.2 16.2 2.9 2.9" />
+                  <path d="M12 18v4" />
+                  <path d="m4.9 19.1 2.9-2.9" />
+                  <path d="M2 12h4" />
+                  <path d="m4.9 4.9 2.9 2.9" />
+                  <circle cx="12" cy="12" r="3" />
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-slate-900">AI Automation</h3>
               <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-                Meta WhatsApp Cloud API receipts, automated lead follow-ups, smart customer reminders, and cross-app workflows that eliminate manual overhead.
+                Meta WhatsApp Cloud API receipts, automated lead follow-ups, smart customer reminders, and cross-app
+                workflows that eliminate manual overhead.
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100">
               <a href="#start-project" data-service="AI Automation"
-                 class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
+                class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
                 <span>Discuss This For My Business</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -970,19 +1184,27 @@
           </article>
 
           <!-- 4. SEO (Local & Global Search Visibility) -->
-          <article class="lg:col-span-3 spotlight-card reveal bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
+          <article
+            class="lg:col-span-3 spotlight-card reveal bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/><path d="M8 12l2-2 2 1.5 3-3.5"/></svg>
+              <div
+                class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <path d="m21 21-4.3-4.3" />
+                  <path d="M8 12l2-2 2 1.5 3-3.5" />
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-slate-900">SEO (Local &amp; Global Search Visibility)</h3>
               <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-                Foundational Google local search setups and commercial organic SEO so high-intent customers in Mumbai, across India, and worldwide discover you first.
+                Foundational Google local search setups and commercial organic SEO so high-intent customers in Mumbai,
+                across India, and worldwide discover you first.
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100">
               <a href="#start-project" data-service="SEO (Local & Global Search Visibility)"
-                 class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
+                class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
                 <span>Discuss This For My Business</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -990,19 +1212,26 @@
           </article>
 
           <!-- 5. Social Media Marketing -->
-          <article class="lg:col-span-3 spotlight-card reveal reveal-delay-1 bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
+          <article
+            class="lg:col-span-3 spotlight-card reveal reveal-delay-1 bg-white rounded-2xl p-7 border border-slate-200/90 hover:border-brand-600/50 transition-all shadow-2xs hover:shadow-card flex flex-col justify-between">
             <div>
-              <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
-                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .17 1L8.91 8.7a3 3 0 1 0 0 6.6l6.26 3.7A3 3 0 1 0 16 18a2.97 2.97 0 0 0-.17 1l-6.26-3.7a3 3 0 0 0 0-6.6l6.26-3.7A3 3 0 0 0 18 8Z"/></svg>
+              <div
+                class="w-11 h-11 rounded-xl bg-brand-50 text-brand-800 border border-brand-200/70 flex items-center justify-center mb-5">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path
+                    d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .17 1L8.91 8.7a3 3 0 1 0 0 6.6l6.26 3.7A3 3 0 1 0 16 18a2.97 2.97 0 0 0-.17 1l-6.26-3.7a3 3 0 0 0 0-6.6l6.26-3.7A3 3 0 0 0 18 8Z" />
+                </svg>
               </div>
               <h3 class="text-lg font-bold text-slate-900">Social Media Marketing</h3>
               <p class="mt-2.5 text-sm text-slate-600 leading-relaxed">
-                Distinctive brand positioning, content systems, and targeted promotional campaigns across Instagram and LinkedIn that turn attention into qualified inquiries.
+                Distinctive brand positioning, content systems, and targeted promotional campaigns across Instagram and
+                LinkedIn that turn attention into qualified inquiries.
               </p>
             </div>
             <div class="mt-6 pt-4 border-t border-slate-100">
               <a href="#start-project" data-service="Social Media Marketing"
-                 class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
+                class="prefill-trigger inline-flex items-center gap-1.5 text-xs font-bold text-brand-800 hover:text-brand-700">
                 <span>Discuss This For My Business</span>
                 <span aria-hidden="true">&rarr;</span>
               </a>
@@ -1016,44 +1245,55 @@
         <div class="mt-14 bg-white rounded-3xl border border-slate-200/90 p-6 sm:p-8 shadow-2xs reveal">
           <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b border-slate-100">
             <div>
-              <span class="text-xs font-semibold uppercase tracking-wider text-brand-700">Our Commitment to Business Owners</span>
-              <h3 class="text-xl font-bold text-slate-950 mt-0.5">Built on Practical Indian Business Sense—Not Agency Fluff</h3>
+              <span class="text-xs font-semibold uppercase tracking-wider text-brand-700">Our Commitment to Business
+                Owners</span>
+              <h3 class="text-xl font-bold text-slate-950 mt-0.5">Built on Practical Indian Business Sense—Not Agency
+                Fluff</h3>
             </div>
-            <a href="tel:+918261056157" class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-brand-800 hover:underline">
+            <a href="tel:+918261056157"
+              class="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-brand-800 hover:underline">
               <span>Talk Directly: +91 82610 56157 &rarr;</span>
             </a>
           </div>
 
           <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <div class="flex items-start gap-3">
-              <span class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">01</span>
+              <span
+                class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">01</span>
               <div>
                 <h4 class="text-sm font-bold text-slate-900">No Bloated Jargon</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Plain-English roadmaps focused strictly on faster operations, customer retention, and inbound inquiries.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Plain-English roadmaps focused strictly on faster
+                  operations, customer retention, and inbound inquiries.</p>
               </div>
             </div>
 
             <div class="flex items-start gap-3">
-              <span class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">02</span>
+              <span
+                class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">02</span>
               <div>
                 <h4 class="text-sm font-bold text-slate-900">Real Indian Workflows</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Engineered around UPI reconciliation, WhatsApp customer habits, GST billing, and mobile-first buyers.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Engineered around UPI reconciliation, WhatsApp
+                  customer habits, GST billing, and mobile-first buyers.</p>
               </div>
             </div>
 
             <div class="flex items-start gap-3">
-              <span class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">03</span>
+              <span
+                class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">03</span>
               <div>
                 <h4 class="text-sm font-bold text-slate-900">Transparent Milestones</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Clear scope, live weekly demos, and predictable deliverables before you commit to full scale.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">Clear scope, live weekly demos, and predictable
+                  deliverables before you commit to full scale.</p>
               </div>
             </div>
 
             <div class="flex items-start gap-3">
-              <span class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">04</span>
+              <span
+                class="w-7 h-7 rounded-lg bg-brand-50 text-brand-800 font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">04</span>
               <div>
                 <h4 class="text-sm font-bold text-slate-900">Direct Founder Execution</h4>
-                <p class="mt-1 text-xs text-slate-600 leading-relaxed">You work directly with the builders—no middle-layer account managers slowing down your launch.</p>
+                <p class="mt-1 text-xs text-slate-600 leading-relaxed">You work directly with the builders—no
+                  middle-layer account managers slowing down your launch.</p>
               </div>
             </div>
           </div>
@@ -1072,22 +1312,29 @@
             <!-- Left Direct Contact Column (Strictly Phone & Email Only — ZERO physical address) -->
             <div class="lg:col-span-5 flex flex-col justify-between">
               <div>
-                <span class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-200/70 text-xs font-semibold">
+                <span
+                  class="inline-block px-3 py-1 rounded-full bg-brand-50 text-brand-800 border border-brand-200/70 text-xs font-semibold">
                   Next Step &bull; Project &amp; Discovery Form
                 </span>
                 <h2 class="mt-4 text-2xl sm:text-3xl font-bold tracking-tight text-slate-950 leading-tight">
                   Ready to Implement This for Your Business?
                 </h2>
                 <p class="mt-3.5 text-sm sm:text-base text-slate-600 leading-relaxed">
-                  Share your details right here—whether we’re wrapping up a live walkthrough or you’re reviewing this link after our chat. We’ll send a tailored scope and timeline within 24 hours.
+                  Share your details right here—whether we’re wrapping up a live walkthrough or you’re reviewing this
+                  link after our chat. We’ll send a tailored scope and timeline within 24 hours.
                 </p>
 
                 <!-- Direct Phone / WhatsApp & Email Cards -->
                 <div class="mt-7 space-y-3.5">
                   <a href="tel:+918261056157"
-                     class="flex items-center gap-3.5 p-4 rounded-2xl bg-white border border-slate-200 hover:border-brand-600 transition-colors group">
-                    <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-800 flex items-center justify-center shrink-0 group-hover:bg-brand-800 group-hover:text-white transition-colors">
-                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    class="flex items-center gap-3.5 p-4 rounded-2xl bg-white border border-slate-200 hover:border-brand-600 transition-colors group">
+                    <div
+                      class="w-10 h-10 rounded-xl bg-brand-50 text-brand-800 flex items-center justify-center shrink-0 group-hover:bg-brand-800 group-hover:text-white transition-colors">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <path
+                          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                      </svg>
                     </div>
                     <div>
                       <p class="text-xs font-medium text-slate-500">Direct Phone / WhatsApp</p>
@@ -1095,14 +1342,19 @@
                     </div>
                   </a>
 
-                  <a href="mailto:admin@harithgrowth.com"
-                     class="flex items-center gap-3.5 p-4 rounded-2xl bg-white border border-slate-200 hover:border-brand-600 transition-colors group">
-                    <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-800 flex items-center justify-center shrink-0 group-hover:bg-brand-800 group-hover:text-white transition-colors">
-                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  <a href="mailto:hellochand99@gmail.com"
+                    class="flex items-center gap-3.5 p-4 rounded-2xl bg-white border border-slate-200 hover:border-brand-600 transition-colors group">
+                    <div
+                      class="w-10 h-10 rounded-xl bg-brand-50 text-brand-800 flex items-center justify-center shrink-0 group-hover:bg-brand-800 group-hover:text-white transition-colors">
+                      <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="16" x="2" y="4" rx="2" />
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                      </svg>
                     </div>
                     <div>
                       <p class="text-xs font-medium text-slate-500">Direct Email</p>
-                      <p class="text-base font-bold text-slate-900">admin@harithgrowth.com</p>
+                      <p class="text-base font-bold text-slate-900">hellochand99@gmail.com</p>
                     </div>
                   </a>
                 </div>
@@ -1122,121 +1374,409 @@
 
             <!-- Right Project & Discovery Form -->
             <div class="lg:col-span-7">
-              <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-2xs">
-                <form id="leadForm" novalidate class="space-y-4">
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <!-- Your Name -->
-                    <div>
-                      <label for="fullName" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
-                        Your Name <span class="text-red-600">*</span>
-                      </label>
-                      <input type="text" id="fullName" name="fullName" required placeholder="e.g., Siddharth Joshi"
-                             class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-700/20 focus:border-brand-700 transition-all" />
-                      <p id="err-fullName" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter your name.</p>
-                    </div>
+              <div class="relative overflow-hidden bg-white rounded-3xl border border-slate-200/90 shadow-card">
+                <!-- Subtle Emerald Top Accent Bar -->
+                <div class="h-1.5 w-full bg-gradient-to-r from-brand-800 via-brand-600 to-emerald-500"></div>
 
-                    <!-- Business / Brand Name -->
-                    <div>
-                      <label for="businessName" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
-                        Business / Brand Name <span class="text-red-600">*</span>
-                      </label>
-                      <input type="text" id="businessName" name="businessName" required placeholder="e.g., Zayden Perfumes"
-                             class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-700/20 focus:border-brand-700 transition-all" />
-                      <p id="err-businessName" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter your business or brand name.</p>
-                    </div>
-                  </div>
-
-                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <!-- Phone / WhatsApp Number -->
-                    <div>
-                      <label for="phoneNumber" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
-                        Phone / WhatsApp Number <span class="text-red-600">*</span>
-                      </label>
-                      <input type="tel" id="phoneNumber" name="phoneNumber" required placeholder="+91 82610 56157"
-                             class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-700/20 focus:border-brand-700 transition-all" />
-                      <p id="err-phoneNumber" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter a valid phone or WhatsApp number.</p>
-                    </div>
-
-                    <!-- Business Type -->
-                    <div>
-                      <label for="businessType" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
-                        Business Type <span class="text-red-600">*</span>
-                      </label>
-                      <div class="relative">
-                        <select id="businessType" name="businessType" required
-                                class="w-full appearance-none px-3.5 py-2.5 pr-9 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-700/20 focus:border-brand-700 transition-all">
-                          <option value="" disabled selected>Select category...</option>
-                          <option value="Retail">Retail (Store / Multi-Branch / Counter)</option>
-                          <option value="Local Service">Local Service Business</option>
-                          <option value="Clothing & D2C">Clothing &amp; D2C Brand</option>
-                          <option value="Other">Other SME / Enterprise</option>
-                        </select>
-                        <svg class="pointer-events-none w-4 h-4 text-slate-500 absolute right-3 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                <div class="p-6 sm:p-8">
+                  <form id="leadForm" novalidate class="space-y-5">
+                    <!-- Row 1: Your Name & Business / Brand Name with Crisp Icons -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <!-- Your Name -->
+                      <div>
+                        <label for="fullName" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
+                          Your Name <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                          <span
+                            class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-slate-400">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                              <circle cx="12" cy="7" r="4" />
+                            </svg>
+                          </span>
+                          <input type="text" id="fullName" name="fullName" required placeholder="e.g., Siddharth Joshi"
+                            class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-slate-300 bg-[#FAFAFA]/60 focus:bg-white text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-3 focus:ring-brand-700/15 focus:border-brand-700 transition-all" />
+                          <span id="ok-fullName"
+                            class="hidden pointer-events-none absolute inset-y-0 right-3 flex items-center text-brand-700">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5">
+                              <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                          </span>
+                        </div>
+                        <p id="err-fullName" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter your
+                          name.</p>
                       </div>
-                      <p id="err-businessType" class="hidden mt-1 text-xs text-red-600 font-medium">Please select your business type.</p>
+
+                      <!-- Business / Brand Name -->
+                      <div>
+                        <label for="businessName" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
+                          Business / Brand Name <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                          <span
+                            class="pointer-events-none absolute inset-y-0 left-3.5 flex items-center text-slate-400">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                              stroke-linecap="round" stroke-linejoin="round">
+                              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
+                              <polyline points="9 22 9 12 15 12 15 22" />
+                            </svg>
+                          </span>
+                          <input type="text" id="businessName" name="businessName" required
+                            placeholder="e.g., Horizon Retail Studio"
+                            class="w-full pl-10 pr-9 py-2.5 rounded-xl border border-slate-300 bg-[#FAFAFA]/60 focus:bg-white text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-3 focus:ring-brand-700/15 focus:border-brand-700 transition-all" />
+                          <span id="ok-businessName"
+                            class="hidden pointer-events-none absolute inset-y-0 right-3 flex items-center text-brand-700">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5">
+                              <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                          </span>
+                        </div>
+                        <p id="err-businessName" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter your
+                          business or brand name.</p>
+                      </div>
                     </div>
-                  </div>
 
-                  <!-- Service Needed -->
-                  <div>
-                    <label for="serviceSelect" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
-                      Service Needed <span class="text-red-600">*</span>
-                    </label>
-                    <div class="relative">
-                      <select id="serviceSelect" name="serviceSelect" required
-                              class="w-full appearance-none px-3.5 py-2.5 pr-9 rounded-xl border border-slate-300 bg-white text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-brand-700/20 focus:border-brand-700 transition-all">
-                        <option value="" disabled selected>Choose a service...</option>
-                        <option value="Custom CRM & POS Software">Custom CRM &amp; POS Software (with WhatsApp Receipts)</option>
-                        <option value="Web Development">Web Development (High-Conversion Storefront / App)</option>
-                        <option value="AI Automation">AI Automation &amp; WhatsApp Cloud Workflows</option>
-                        <option value="SEO (Local & Global Search Visibility)">SEO (Local Google Setup &amp; Search Visibility)</option>
-                        <option value="Social Media Marketing">Social Media Marketing &amp; Brand Positioning</option>
-                        <option value="Complete Growth System">Complete Growth System (Software + Marketing)</option>
-                      </select>
-                      <svg class="pointer-events-none w-4 h-4 text-slate-500 absolute right-3 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                    <!-- Row 2: Indian +91 Phone / WhatsApp Input & Business Category -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                      <!-- Phone / WhatsApp Number with +91 Prefix Badge -->
+                      <div>
+                        <label for="phoneNumber" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
+                          WhatsApp / Mobile Number <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative flex items-stretch">
+                          <span
+                            class="inline-flex items-center gap-1.5 px-3 rounded-l-xl border border-r-0 border-slate-300 bg-slate-100/90 text-xs font-bold text-slate-700 select-none">
+                            <svg class="w-3.5 h-3.5 text-brand-700" viewBox="0 0 24 24" fill="none"
+                              stroke="currentColor" stroke-width="2.2">
+                              <path
+                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                            <span>+91</span>
+                          </span>
+                          <input type="tel" id="phoneNumber" name="phoneNumber" required inputmode="tel" maxlength="11"
+                            placeholder="98765 43210"
+                            class="w-full px-3.5 pr-9 py-2.5 rounded-r-xl border border-slate-300 bg-[#FAFAFA]/60 focus:bg-white text-slate-900 text-sm font-medium placeholder:text-slate-400 focus:outline-none focus:ring-3 focus:ring-brand-700/15 focus:border-brand-700 transition-all" />
+                          <span id="ok-phoneNumber"
+                            class="hidden pointer-events-none absolute inset-y-0 right-3 flex items-center text-brand-700">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2.5">
+                              <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                          </span>
+                        </div>
+                        <p id="hint-phoneNumber" class="mt-1 text-[11px] text-slate-500">10-digit Indian mobile number
+                          for instant WhatsApp summary.</p>
+                        <p id="err-phoneNumber" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter a
+                          valid 10-digit mobile number.</p>
+                      </div>
+
+                      <!-- Business Type -->
+                      <div>
+                        <label for="businessType" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
+                          Business Segment <span class="text-red-600">*</span>
+                        </label>
+                        <div class="relative">
+                          <select id="businessType" name="businessType" required
+                            class="w-full appearance-none px-3.5 py-2.5 pr-9 rounded-xl border border-slate-300 bg-[#FAFAFA]/60 focus:bg-white text-slate-900 text-sm focus:outline-none focus:ring-3 focus:ring-brand-700/15 focus:border-brand-700 transition-all">
+                            <option value="" disabled selected>Select segment...</option>
+                            <option value="Retail">Retail (Store / Multi-Branch / Counter)</option>
+                            <option value="Local Service">Local Service Business</option>
+                            <option value="Clothing & D2C">Clothing &amp; D2C Brand</option>
+                            <option value="Other">Other SME / Enterprise</option>
+                          </select>
+                          <svg
+                            class="pointer-events-none w-4 h-4 text-slate-500 absolute right-3 top-1/2 -translate-y-1/2"
+                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="6 9 12 15 18 9" />
+                          </svg>
+                        </div>
+                        <p id="err-businessType" class="hidden mt-1 text-xs text-red-600 font-medium">Please select your
+                          business segment.</p>
+                      </div>
                     </div>
-                    <p id="err-serviceSelect" class="hidden mt-1 text-xs text-red-600 font-medium">Please select a service.</p>
-                  </div>
 
-                  <!-- Brief Goal -->
-                  <div>
-                    <label for="projectBrief" class="block text-xs sm:text-sm font-semibold text-slate-800 mb-1.5">
-                      Brief Goal <span class="text-red-600">*</span>
-                    </label>
-                    <textarea id="projectBrief" name="projectBrief" rows="3" required
-                              placeholder="Tell us what you want to improve—e.g., faster counter billing, local Google calls, or launching a clothing brand..."
-                              class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-brand-700/20 focus:border-brand-700 transition-all resize-y"></textarea>
-                    <p id="err-projectBrief" class="hidden mt-1 text-xs text-red-600 font-medium">Please enter a brief goal (at least 8 characters).</p>
-                  </div>
+                    <!-- Interactive Multi-Select Service Pills -->
+                    <div>
+                      <div class="flex items-center justify-between mb-2">
+                        <label class="block text-xs sm:text-sm font-semibold text-slate-800">
+                          Services Needed <span class="text-red-600">*</span>
+                          <span class="font-normal text-xs text-slate-500 ml-1">(Tap one or more)</span>
+                        </label>
+                        <span id="selectedServiceCount"
+                          class="text-[11px] font-semibold text-brand-800 bg-brand-50 px-2 py-0.5 rounded-md hidden">1
+                          selected</span>
+                      </div>
 
-                  <!-- Submit CTA -->
-                  <button type="submit"
-                          class="magnetic-btn w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-sm sm:text-base font-semibold text-white bg-brand-800 hover:bg-brand-700 shadow-sm cursor-pointer">
-                    <span>Lock In Your Discovery Plan</span>
-                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-                  </button>
+                      <div id="servicePillsGrid" class="grid grid-cols-1 sm:grid-cols-2 gap-2" role="group"
+                        aria-label="Select one or more services">
+                        <button type="button" data-service-value="Custom CRM & POS Software"
+                          class="service-pill-btn group flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-[#FAFAFA] hover:border-brand-600 text-left text-xs font-semibold text-slate-700 transition-all cursor-pointer">
+                          <span
+                            class="pill-icon w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition-colors">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2">
+                              <ellipse cx="12" cy="5" rx="9" ry="3" />
+                              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+                              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+                            </svg>
+                          </span>
+                          <span class="flex-1 leading-tight">Custom POS &amp; CRM Software</span>
+                          <span
+                            class="pill-check w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center text-white text-[10px] transition-colors">&#10003;</span>
+                        </button>
 
-                  <p class="text-center text-xs text-slate-500">
-                    Prefer an immediate call? Tap <a href="tel:+918261056157" class="font-bold text-slate-800 hover:text-brand-800 underline">+91 82610 56157</a>
-                  </p>
-                </form>
+                        <button type="button" data-service-value="Web Development"
+                          class="service-pill-btn group flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-[#FAFAFA] hover:border-brand-600 text-left text-xs font-semibold text-slate-700 transition-all cursor-pointer">
+                          <span
+                            class="pill-icon w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition-colors">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2">
+                              <rect x="2" y="3" width="20" height="14" rx="2" />
+                              <line x1="8" y1="21" x2="16" y2="21" />
+                              <line x1="12" y1="17" x2="12" y2="21" />
+                            </svg>
+                          </span>
+                          <span class="flex-1 leading-tight">Web Development &amp; Storefront</span>
+                          <span
+                            class="pill-check w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center text-white text-[10px] transition-colors">&#10003;</span>
+                        </button>
 
-                <!-- Animated Confirmation State -->
-                <div id="confirmationState" class="hidden py-6 text-center space-y-4 animate-msg-pop">
-                  <div class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-800 border border-brand-200 flex items-center justify-center mx-auto">
-                    <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </div>
-                  <h3 class="text-xl sm:text-2xl font-bold text-slate-950">Project Brief Locked In</h3>
-                  <p id="confirmationMessage" class="text-sm text-slate-600 max-w-md mx-auto leading-relaxed"></p>
-                  <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3">
-                    <a href="tel:+918261056157"
-                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 transition-colors">
-                      <span>Call Direct: +91 82610 56157</span>
-                    </a>
-                    <button type="button" id="resetFormBtn"
-                            class="w-full sm:w-auto inline-flex items-center justify-center px-5 py-3 rounded-xl text-sm font-medium text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer">
-                      Edit / Send Another Brief
+                        <button type="button" data-service-value="AI Automation"
+                          class="service-pill-btn group flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-[#FAFAFA] hover:border-brand-600 text-left text-xs font-semibold text-slate-700 transition-all cursor-pointer">
+                          <span
+                            class="pill-icon w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition-colors">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2">
+                              <path
+                                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                          </span>
+                          <span class="flex-1 leading-tight">AI &amp; WhatsApp Automation</span>
+                          <span
+                            class="pill-check w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center text-white text-[10px] transition-colors">&#10003;</span>
+                        </button>
+
+                        <button type="button" data-service-value="SEO (Local & Global Search Visibility)"
+                          class="service-pill-btn group flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-[#FAFAFA] hover:border-brand-600 text-left text-xs font-semibold text-slate-700 transition-all cursor-pointer">
+                          <span
+                            class="pill-icon w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition-colors">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2">
+                              <circle cx="11" cy="11" r="8" />
+                              <path d="m21 21-4.3-4.3" />
+                            </svg>
+                          </span>
+                          <span class="flex-1 leading-tight">Local Google Setup &amp; SEO</span>
+                          <span
+                            class="pill-check w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center text-white text-[10px] transition-colors">&#10003;</span>
+                        </button>
+
+                        <button type="button" data-service-value="Social Media Marketing"
+                          class="service-pill-btn group flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-[#FAFAFA] hover:border-brand-600 text-left text-xs font-semibold text-slate-700 transition-all cursor-pointer">
+                          <span
+                            class="pill-icon w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition-colors">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2">
+                              <path
+                                d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .17 1L8.91 8.7a3 3 0 1 0 0 6.6l6.26 3.7A3 3 0 1 0 16 18a2.97 2.97 0 0 0-.17 1l-6.26-3.7a3 3 0 0 0 0-6.6l6.26-3.7A3 3 0 0 0 18 8Z" />
+                            </svg>
+                          </span>
+                          <span class="flex-1 leading-tight">Social Media &amp; Brand Growth</span>
+                          <span
+                            class="pill-check w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center text-white text-[10px] transition-colors">&#10003;</span>
+                        </button>
+
+                        <button type="button" data-service-value="Complete Growth System"
+                          class="service-pill-btn group flex items-center gap-2.5 p-2.5 rounded-xl border border-slate-200 bg-[#FAFAFA] hover:border-brand-600 text-left text-xs font-semibold text-slate-700 transition-all cursor-pointer">
+                          <span
+                            class="pill-icon w-7 h-7 rounded-lg bg-white border border-slate-200 text-slate-600 flex items-center justify-center shrink-0 transition-colors">
+                            <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                              stroke-width="2">
+                              <polygon
+                                points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                          </span>
+                          <span class="flex-1 leading-tight">Complete Software + Growth</span>
+                          <span
+                            class="pill-check w-4 h-4 rounded-full border border-slate-300 flex items-center justify-center text-white text-[10px] transition-colors">&#10003;</span>
+                        </button>
+                      </div>
+                      <p id="err-services" class="hidden mt-1.5 text-xs text-red-600 font-medium">Please tap at least
+                        one service above.</p>
+                    </div>
+
+                    <!-- Quick Timeline / Stage Selector Pills -->
+                    <div>
+                      <label class="block text-xs sm:text-sm font-semibold text-slate-800 mb-2">
+                        Target Timeline / Stage
+                        <span class="font-normal text-xs text-slate-500 ml-1">(Optional)</span>
+                      </label>
+                      <div class="flex flex-wrap gap-2" role="radiogroup" aria-label="Target Timeline">
+                        <button type="button" data-timeline="Urgent / This Month"
+                          class="timeline-pill-btn px-3 py-1.5 rounded-xl border border-brand-700 bg-brand-800 text-white text-xs font-semibold transition-all cursor-pointer">
+                          Urgent / This Month
+                        </button>
+                        <button type="button" data-timeline="Exploring for Next Quarter"
+                          class="timeline-pill-btn px-3 py-1.5 rounded-xl border border-slate-200 bg-[#FAFAFA] text-slate-700 hover:border-brand-600 text-xs font-semibold transition-all cursor-pointer">
+                          Exploring for Next Quarter
+                        </button>
+                        <button type="button" data-timeline="Just Want a Demo"
+                          class="timeline-pill-btn px-3 py-1.5 rounded-xl border border-slate-200 bg-[#FAFAFA] text-slate-700 hover:border-brand-600 text-xs font-semibold transition-all cursor-pointer">
+                          Just Want a Demo
+                        </button>
+                      </div>
+                    </div>
+
+                    <!-- Current Bottleneck / Goal with One-Tap Quick-Prompt Chips -->
+                    <div>
+                      <div class="flex items-center justify-between mb-1.5">
+                        <label for="projectBrief" class="block text-xs sm:text-sm font-semibold text-slate-800">
+                          Current Bottleneck / Goal <span class="text-red-600">*</span>
+                        </label>
+                        <span class="text-[11px] text-slate-400">Tap chips to quick-fill</span>
+                      </div>
+
+                      <!-- One-Tap Quick-Prompt Chips -->
+                      <div class="flex flex-wrap gap-1.5 mb-2">
+                        <button type="button" data-prompt="Rush-hour billing & WhatsApp receipts"
+                          class="quick-prompt-chip px-2.5 py-1 rounded-lg bg-brand-50/80 hover:bg-brand-100 border border-brand-200/80 text-[11px] font-medium text-brand-900 transition-colors cursor-pointer">
+                          + Rush-hour billing &amp; WhatsApp receipts
+                        </button>
+                        <button type="button" data-prompt="Not showing up on local Google searches"
+                          class="quick-prompt-chip px-2.5 py-1 rounded-lg bg-brand-50/80 hover:bg-brand-100 border border-brand-200/80 text-[11px] font-medium text-brand-900 transition-colors cursor-pointer">
+                          + Not showing up on local Google searches
+                        </button>
+                        <button type="button" data-prompt="Need a distinct clothing storefront"
+                          class="quick-prompt-chip px-2.5 py-1 rounded-lg bg-brand-50/80 hover:bg-brand-100 border border-brand-200/80 text-[11px] font-medium text-brand-900 transition-colors cursor-pointer">
+                          + Need a distinct clothing storefront
+                        </button>
+                        <button type="button" data-prompt="Automate repetitive follow-ups"
+                          class="quick-prompt-chip px-2.5 py-1 rounded-lg bg-brand-50/80 hover:bg-brand-100 border border-brand-200/80 text-[11px] font-medium text-brand-900 transition-colors cursor-pointer">
+                          + Automate repetitive follow-ups
+                        </button>
+                      </div>
+
+                      <textarea id="projectBrief" name="projectBrief" rows="3" required
+                        placeholder="Briefly share what you want to fix or launch (e.g., faster counter checkout, more local calls, or a new store)..."
+                        class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-[#FAFAFA]/60 focus:bg-white text-slate-900 text-sm placeholder:text-slate-400 focus:outline-none focus:ring-3 focus:ring-brand-700/15 focus:border-brand-700 transition-all resize-y"></textarea>
+                      <p id="err-projectBrief" class="hidden mt-1 text-xs text-red-600 font-medium">Please share a short
+                        note or tap one of the quick-fill chips above.</p>
+                    </div>
+
+                    <!-- Submit Error Banner (Network / Fallback) -->
+                    <div id="formErrorBanner"
+                      class="hidden p-3.5 rounded-xl bg-red-50 border border-red-200 text-xs text-red-800 leading-relaxed">
+                      We couldn’t reach the email relay right now. Please tap to send directly via email:
+                      <a id="mailtoFallbackLink" href="mailto:hellochand99@gmail.com"
+                        class="font-bold underline text-red-900">hellochand99@gmail.com</a>
+                      or call <a href="tel:+918261056157" class="font-bold underline text-red-900">+91 82610 56157</a>.
+                    </div>
+
+                    <!-- Micro-Trust Reassurance Strip -->
+                    <div
+                      class="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 py-2 px-3 rounded-xl bg-brand-50/60 border border-brand-200/60 text-[11px] font-medium text-brand-900">
+                      <span class="inline-flex items-center gap-1">
+                        <svg class="w-3.5 h-3.5 text-brand-700" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                          stroke-width="2.4">
+                          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                        </svg>
+                        No spam
+                      </span>
+                      <span class="text-brand-300">&bull;</span>
+                      <span>Direct founder review</span>
+                      <span class="text-brand-300">&bull;</span>
+                      <span>Reply within 24 hrs</span>
+                    </div>
+
+                    <!-- Submit CTA -->
+                    <button type="submit" id="submitLeadBtn"
+                      class="magnetic-btn w-full inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl text-sm sm:text-base font-semibold text-white bg-brand-800 hover:bg-brand-700 disabled:opacity-70 disabled:cursor-not-allowed shadow-md cursor-pointer">
+                      <span id="submitBtnText">Lock In Your Discovery Plan</span>
+                      <svg id="submitBtnIcon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13" />
+                        <polygon points="22 2 15 22 11 13 2 9 22 2" />
+                      </svg>
+                      <svg id="submitBtnSpinner" class="hidden w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none"
+                        aria-hidden="true">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3">
+                        </circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8v4a4 4 0 00-4 4H4z"></path>
+                      </svg>
                     </button>
+
+                    <p class="text-center text-xs text-slate-500">
+                      Prefer an immediate call? Tap <a href="tel:+918261056157"
+                        class="font-bold text-slate-800 hover:text-brand-800 underline">+91 82610 56157</a>
+                    </p>
+                  </form>
+
+                  <!-- Polished Pitch-Ready Confirmation Card -->
+                  <div id="confirmationState" class="hidden py-4 space-y-5 animate-msg-pop">
+                    <div class="text-center space-y-2">
+                      <div
+                        class="w-14 h-14 rounded-2xl bg-brand-50 text-brand-800 border border-brand-200 flex items-center justify-center mx-auto">
+                        <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"
+                          stroke-linecap="round" stroke-linejoin="round">
+                          <polyline points="20 6 9 17 4 12" />
+                        </svg>
+                      </div>
+                      <h3 class="text-xl sm:text-2xl font-bold text-slate-950">Inquiry Dispatched Directly</h3>
+                      <p id="confirmationMessage"
+                        class="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed"></p>
+                    </div>
+
+                    <!-- Structured Summary Box for Pitch Table Review -->
+                    <div class="bg-[#FAFAFA] rounded-2xl border border-slate-200/90 p-4 space-y-2.5 text-xs">
+                      <div class="flex items-center justify-between border-b border-slate-200/70 pb-2">
+                        <span class="font-bold uppercase tracking-wider text-slate-500 text-[10px]">Submitted Brief
+                          Summary</span>
+                        <span class="inline-flex items-center gap-1.5 text-brand-800 font-semibold">
+                          <span class="w-1.5 h-1.5 rounded-full bg-brand-600"></span>
+                          Sent to hellochand99@gmail.com
+                        </span>
+                      </div>
+                      <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                        <div>
+                          <span class="text-slate-400 block text-[11px]">Contact &amp; WhatsApp</span>
+                          <span id="summaryContact" class="font-bold text-slate-900">—</span>
+                        </div>
+                        <div>
+                          <span class="text-slate-400 block text-[11px]">Timeline / Stage</span>
+                          <span id="summaryTimeline" class="font-bold text-slate-900">—</span>
+                        </div>
+                      </div>
+                      <div>
+                        <span class="text-slate-400 block text-[11px]">Selected Services</span>
+                        <span id="summaryServices" class="font-semibold text-brand-900">—</span>
+                      </div>
+                      <div>
+                        <span class="text-slate-400 block text-[11px]">Next Steps</span>
+                        <span class="text-slate-700">We’ll review your brief and send a tailored roadmap &amp; estimate
+                          on WhatsApp/call within 24 hours.</span>
+                      </div>
+                    </div>
+
+                    <!-- Action Buttons: Copy Summary for WhatsApp + Reset -->
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5">
+                      <button type="button" id="copyWhatsappSummaryBtn"
+                        class="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-white bg-brand-800 hover:bg-brand-700 transition-colors cursor-pointer">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                          <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+                          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                        </svg>
+                        <span id="copyBtnLabel">Copy Summary for WhatsApp</span>
+                      </button>
+
+                      <button type="button" id="resetFormBtn"
+                        class="inline-flex items-center justify-center px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-slate-700 bg-slate-100 hover:bg-slate-200 transition-colors cursor-pointer">
+                        Submit Another Inquiry
+                      </button>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -1253,7 +1793,8 @@
   ========================================================== -->
   <footer class="bg-[#FAFAFA] border-t border-slate-200/80 py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-slate-200/70">
+      <div
+        class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pb-6 border-b border-slate-200/70">
         <div>
           <a href="#overview" class="inline-flex items-center gap-2">
             <span class="text-xl tracking-tight text-slate-900 font-semibold">
@@ -1267,7 +1808,8 @@
 
         <div class="flex flex-wrap items-center gap-5 text-xs sm:text-sm font-semibold text-slate-700">
           <a href="tel:+918261056157" class="text-brand-800 hover:underline">+91 82610 56157</a>
-          <a href="mailto:admin@harithgrowth.com" class="hover:text-brand-800 transition-colors">admin@harithgrowth.com</a>
+          <a href="mailto:hellochand99@gmail.com"
+            class="hover:text-brand-800 transition-colors">hellochand99@gmail.com</a>
           <a href="#start-project" class="hover:text-brand-800 transition-colors">Start Project</a>
         </div>
       </div>
@@ -1568,7 +2110,7 @@
           document.getElementById('tallyBills').textContent = billsTodayCount;
 
           // Update WhatsApp Phone Mockup with pop animation
-          const custName = (document.getElementById('posCustName').value || 'Valued Guest').trim();
+          const custName = (document.getElementById('posCustName').value || 'Valued Customer').trim();
           const waBubble = document.getElementById('waReceiptBubble');
           waBubble.classList.remove('animate-msg-pop');
           void waBubble.offsetWidth; // trigger reflow
@@ -1692,18 +2234,99 @@
       }
 
       /* ---------------------------------------------------------
-         8. PRE-FILL INQUIRY FORM FROM PITCH CARDS & VALIDATION
+         8. POLISHED INQUIRY FORM, MULTI-SELECT PILLS & AJAX SUBMIT
       ---------------------------------------------------------- */
-      const serviceSelect = document.getElementById('serviceSelect');
       const businessTypeSelect = document.getElementById('businessType');
+      const servicePillBtns = document.querySelectorAll('.service-pill-btn');
+      const selectedServiceCountEl = document.getElementById('selectedServiceCount');
+      const timelinePillBtns = document.querySelectorAll('.timeline-pill-btn');
+      const quickPromptChips = document.querySelectorAll('.quick-prompt-chip');
 
+      let selectedServices = new Set();
+      let selectedTimeline = 'Urgent / This Month';
+      let lastFormattedSummary = '';
+
+      function syncServicePillsUI() {
+        servicePillBtns.forEach((btn) => {
+          const val = btn.getAttribute('data-service-value');
+          const isSelected = selectedServices.has(val);
+          const iconBox = btn.querySelector('.pill-icon');
+          const checkCircle = btn.querySelector('.pill-check');
+
+          btn.classList.toggle('border-brand-700', isSelected);
+          btn.classList.toggle('bg-brand-50/70', isSelected);
+          btn.classList.toggle('text-brand-950', isSelected);
+          btn.classList.toggle('shadow-2xs', isSelected);
+          btn.classList.toggle('border-slate-200', !isSelected);
+          btn.classList.toggle('bg-[#FAFAFA]', !isSelected);
+          btn.classList.toggle('text-slate-700', !isSelected);
+
+          if (iconBox) {
+            iconBox.classList.toggle('bg-brand-800', isSelected);
+            iconBox.classList.toggle('text-white', isSelected);
+            iconBox.classList.toggle('border-brand-800', isSelected);
+            iconBox.classList.toggle('bg-white', !isSelected);
+            iconBox.classList.toggle('text-slate-600', !isSelected);
+            iconBox.classList.toggle('border-slate-200', !isSelected);
+          }
+          if (checkCircle) {
+            checkCircle.classList.toggle('bg-brand-800', isSelected);
+            checkCircle.classList.toggle('border-brand-800', isSelected);
+            checkCircle.classList.toggle('border-slate-300', !isSelected);
+          }
+        });
+
+        if (selectedServiceCountEl) {
+          if (selectedServices.size > 0) {
+            selectedServiceCountEl.textContent = `${selectedServices.size} selected`;
+            selectedServiceCountEl.classList.remove('hidden');
+          } else {
+            selectedServiceCountEl.classList.add('hidden');
+          }
+        }
+
+        const errSvc = document.getElementById('err-services');
+        if (selectedServices.size > 0 && errSvc) {
+          errSvc.classList.add('hidden');
+        }
+      }
+
+      servicePillBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const val = btn.getAttribute('data-service-value');
+          if (selectedServices.has(val)) {
+            selectedServices.delete(val);
+          } else {
+            selectedServices.add(val);
+          }
+          syncServicePillsUI();
+        });
+      });
+
+      // Timeline / Stage single-select pills
+      timelinePillBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedTimeline = btn.getAttribute('data-timeline');
+          timelinePillBtns.forEach((b) => {
+            const active = b.getAttribute('data-timeline') === selectedTimeline;
+            b.classList.toggle('bg-brand-800', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('border-brand-700', active);
+            b.classList.toggle('bg-[#FAFAFA]', !active);
+            b.classList.toggle('text-slate-700', !active);
+            b.classList.toggle('border-slate-200', !active);
+          });
+        });
+      });
+
+      // Sync story & capability card triggers to Service Pills & Business Type
       document.querySelectorAll('.prefill-trigger').forEach((trigger) => {
         trigger.addEventListener('click', () => {
           const svc = trigger.getAttribute('data-service');
           const biz = trigger.getAttribute('data-biz');
-          if (svc && serviceSelect) {
-            serviceSelect.value = svc;
-            clearFieldError(serviceSelect, 'err-serviceSelect');
+          if (svc) {
+            selectedServices.add(svc);
+            syncServicePillsUI();
           }
           if (biz && businessTypeSelect) {
             businessTypeSelect.value = biz;
@@ -1712,19 +2335,74 @@
         });
       });
 
+      // One-tap quick-prompt chips for Current Bottleneck / Goal
+      const projectBriefEl = document.getElementById('projectBrief');
+      quickPromptChips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          if (!projectBriefEl) return;
+          const phrase = chip.getAttribute('data-prompt');
+          const current = projectBriefEl.value.trim();
+          if (!current) {
+            projectBriefEl.value = phrase;
+          } else if (!current.toLowerCase().includes(phrase.toLowerCase())) {
+            projectBriefEl.value = `${current}; ${phrase}`;
+          }
+          clearFieldError(projectBriefEl, 'err-projectBrief');
+          projectBriefEl.focus();
+        });
+      });
+
       const leadForm = document.getElementById('leadForm');
       const confirmationState = document.getElementById('confirmationState');
       const confirmationMessage = document.getElementById('confirmationMessage');
       const resetFormBtn = document.getElementById('resetFormBtn');
+      const copyWhatsappSummaryBtn = document.getElementById('copyWhatsappSummaryBtn');
+      const copyBtnLabel = document.getElementById('copyBtnLabel');
+      const formErrorBanner = document.getElementById('formErrorBanner');
+      const mailtoFallbackLink = document.getElementById('mailtoFallbackLink');
+      const submitLeadBtn = document.getElementById('submitLeadBtn');
+      const submitBtnText = document.getElementById('submitBtnText');
+      const submitBtnIcon = document.getElementById('submitBtnIcon');
+      const submitBtnSpinner = document.getElementById('submitBtnSpinner');
+
+      const TARGET_EMAIL = 'hellochand99@gmail.com';
+      const FORMSUBMIT_AJAX_URL = `https://formsubmit.co/ajax/${TARGET_EMAIL}`;
 
       const fields = {
         fullName: document.getElementById('fullName'),
         businessName: document.getElementById('businessName'),
         phoneNumber: document.getElementById('phoneNumber'),
         businessType: document.getElementById('businessType'),
-        serviceSelect: document.getElementById('serviceSelect'),
         projectBrief: document.getElementById('projectBrief')
       };
+
+      // Indian 10-digit mobile auto-formatter (e.g., "98765 43210")
+      if (fields.phoneNumber) {
+        fields.phoneNumber.addEventListener('input', () => {
+          let digits = fields.phoneNumber.value.replace(/\D/g, '');
+          if (digits.startsWith('91') && digits.length > 10) {
+            digits = digits.slice(2);
+          }
+          digits = digits.slice(0, 10);
+          fields.phoneNumber.value = digits.length > 5
+            ? `${digits.slice(0, 5)} ${digits.slice(5)}`
+            : digits;
+
+          const okBadge = document.getElementById('ok-phoneNumber');
+          if (okBadge) okBadge.classList.toggle('hidden', digits.length !== 10);
+        });
+      }
+
+      // Live subtle checkmarks for Name & Business Name
+      ['fullName', 'businessName'].forEach((key) => {
+        const inputEl = fields[key];
+        const okBadge = document.getElementById(`ok-${key}`);
+        if (inputEl && okBadge) {
+          inputEl.addEventListener('input', () => {
+            okBadge.classList.toggle('hidden', inputEl.value.trim().length < 2);
+          });
+        }
+      });
 
       function showFieldError(inputEl, errorId) {
         const errEl = document.getElementById(errorId);
@@ -1744,15 +2422,29 @@
         if (errEl) errEl.classList.add('hidden');
       }
 
+      function setSubmittingState(isSubmitting) {
+        if (!submitLeadBtn) return;
+        submitLeadBtn.disabled = isSubmitting;
+        if (submitBtnText) {
+          submitBtnText.textContent = isSubmitting ? 'Dispatching Inquiry...' : 'Lock In Your Discovery Plan';
+        }
+        if (submitBtnIcon) submitBtnIcon.classList.toggle('hidden', isSubmitting);
+        if (submitBtnSpinner) submitBtnSpinner.classList.toggle('hidden', !isSubmitting);
+      }
+
       Object.entries(fields).forEach(([key, inputEl]) => {
         if (!inputEl) return;
         const evt = inputEl.tagName === 'SELECT' ? 'change' : 'input';
-        inputEl.addEventListener(evt, () => clearFieldError(inputEl, `err-${key}`));
+        inputEl.addEventListener(evt, () => {
+          clearFieldError(inputEl, `err-${key}`);
+          if (formErrorBanner) formErrorBanner.classList.add('hidden');
+        });
       });
 
       if (leadForm) {
-        leadForm.addEventListener('submit', (e) => {
+        leadForm.addEventListener('submit', async (e) => {
           e.preventDefault();
+          if (formErrorBanner) formErrorBanner.classList.add('hidden');
           let valid = true;
 
           if (fields.fullName.value.trim().length < 2) {
@@ -1763,8 +2455,8 @@
             showFieldError(fields.businessName, 'err-businessName');
             valid = false;
           }
-          const digitCount = (fields.phoneNumber.value.match(/\d/g) || []).length;
-          if (digitCount < 7) {
+          const rawDigits = fields.phoneNumber.value.replace(/\D/g, '');
+          if (rawDigits.length !== 10) {
             showFieldError(fields.phoneNumber, 'err-phoneNumber');
             valid = false;
           }
@@ -1772,36 +2464,148 @@
             showFieldError(fields.businessType, 'err-businessType');
             valid = false;
           }
-          if (!fields.serviceSelect.value) {
-            showFieldError(fields.serviceSelect, 'err-serviceSelect');
+          if (selectedServices.size === 0) {
+            const errSvc = document.getElementById('err-services');
+            if (errSvc) errSvc.classList.remove('hidden');
             valid = false;
           }
-          if (fields.projectBrief.value.trim().length < 8) {
+          if (fields.projectBrief.value.trim().length < 6) {
             showFieldError(fields.projectBrief, 'err-projectBrief');
             valid = false;
           }
 
           if (!valid) {
             const firstErr = leadForm.querySelector('.border-red-500');
-            if (firstErr) firstErr.focus();
+            if (firstErr) {
+              firstErr.focus();
+            } else if (selectedServices.size === 0) {
+              document.getElementById('servicePillsGrid')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
             return;
           }
 
           const nameVal = fields.fullName.value.trim();
           const bizVal = fields.businessName.value.trim();
-          const svcVal = fields.serviceSelect.value;
-          const phoneVal = fields.phoneNumber.value.trim();
+          const formattedPhone = `+91 ${fields.phoneNumber.value.trim()}`;
+          const bizTypeVal = fields.businessType.value;
+          const servicesListStr = Array.from(selectedServices).join(', ');
+          const briefVal = fields.projectBrief.value.trim();
 
-          confirmationMessage.textContent = `Thank you, ${nameVal}! We have locked in your discovery plan for ${bizVal} (${svcVal}) and will connect with you on ${phoneVal} within 24 hours.`;
-          leadForm.classList.add('hidden');
-          confirmationState.classList.remove('hidden');
+          // Build clean WhatsApp copy summary for table pitch use
+          lastFormattedSummary = [
+            `*Harith Growth — Discovery Brief*`,
+            `Name: ${nameVal} (${bizVal})`,
+            `Segment: ${bizTypeVal}`,
+            `WhatsApp: ${formattedPhone}`,
+            `Services: ${servicesListStr}`,
+            `Timeline: ${selectedTimeline}`,
+            `Goal: ${briefVal}`,
+            `Direct Line: +91 82610 56157 | harithgrowth.com`
+          ].join('\n');
+
+          // Prepare mailto fallback with pre-populated query details
+          const mailSubject = encodeURIComponent(`Harith Growth Inquiry: ${bizVal} (${servicesListStr})`);
+          const mailBody = encodeURIComponent(
+            `Name: ${nameVal}\nBusiness: ${bizVal}\nSegment: ${bizTypeVal}\nPhone/WhatsApp: ${formattedPhone}\nServices: ${servicesListStr}\nTimeline: ${selectedTimeline}\nNotes: ${briefVal}`
+          );
+          if (mailtoFallbackLink) {
+            mailtoFallbackLink.href = `mailto:${TARGET_EMAIL}?subject=${mailSubject}&body=${mailBody}`;
+          }
+
+          setSubmittingState(true);
+
+          try {
+            const response = await fetch(FORMSUBMIT_AJAX_URL, {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+              },
+              body: JSON.stringify({
+                _subject: `New Harith Growth Inquiry — ${bizVal}`,
+                _template: 'table',
+                _captcha: 'false',
+                name: nameVal,
+                business: bizVal,
+                segment: bizTypeVal,
+                phone: formattedPhone,
+                services: servicesListStr,
+                timeline: selectedTimeline,
+                notes: briefVal
+              })
+            });
+
+            if (!response.ok) {
+              throw new Error(`FormSubmit HTTP ${response.status}`);
+            }
+
+            const result = await response.json();
+            if (result.success === 'false' || result.success === false) {
+              throw new Error(result.message || 'Submission rejected');
+            }
+
+            confirmationMessage.textContent = `Thank you, ${nameVal}! Your brief for ${bizVal} is locked in and sent directly to our team.`;
+            document.getElementById('summaryContact').textContent = `${nameVal} • ${formattedPhone}`;
+            document.getElementById('summaryTimeline').textContent = selectedTimeline;
+            document.getElementById('summaryServices').textContent = servicesListStr;
+
+            leadForm.classList.add('hidden');
+            confirmationState.classList.remove('hidden');
+          } catch (err) {
+            console.error('Direct inquiry dispatch failed:', err);
+            if (formErrorBanner) {
+              formErrorBanner.classList.remove('hidden');
+            }
+          } finally {
+            setSubmittingState(false);
+          }
+        });
+      }
+
+      // One-Click Copy Summary for WhatsApp (using execCommand fallback for iframe safety)
+      if (copyWhatsappSummaryBtn) {
+        copyWhatsappSummaryBtn.addEventListener('click', () => {
+          if (!lastFormattedSummary) return;
+          const tempArea = document.createElement('textarea');
+          tempArea.value = lastFormattedSummary;
+          tempArea.style.position = 'fixed';
+          tempArea.style.opacity = '0';
+          document.body.appendChild(tempArea);
+          tempArea.select();
+          try {
+            document.execCommand('copy');
+            if (copyBtnLabel) copyBtnLabel.textContent = 'Copied for WhatsApp!';
+            setTimeout(() => {
+              if (copyBtnLabel) copyBtnLabel.textContent = 'Copy Summary for WhatsApp';
+            }, 2200);
+          } catch (copyErr) {
+            console.error('Copy failed:', copyErr);
+          } finally {
+            document.body.removeChild(tempArea);
+          }
         });
       }
 
       if (resetFormBtn) {
         resetFormBtn.addEventListener('click', () => {
           leadForm.reset();
+          selectedServices.clear();
+          syncServicePillsUI();
+          selectedTimeline = 'Urgent / This Month';
+          timelinePillBtns.forEach((b) => {
+            const active = b.getAttribute('data-timeline') === selectedTimeline;
+            b.classList.toggle('bg-brand-800', active);
+            b.classList.toggle('text-white', active);
+            b.classList.toggle('border-brand-700', active);
+            b.classList.toggle('bg-[#FAFAFA]', !active);
+            b.classList.toggle('text-slate-700', !active);
+            b.classList.toggle('border-slate-200', !active);
+          });
+          ['fullName', 'businessName', 'phoneNumber'].forEach((k) => {
+            document.getElementById(`ok-${k}`)?.classList.add('hidden');
+          });
           Object.entries(fields).forEach(([key, inputEl]) => clearFieldError(inputEl, `err-${key}`));
+          if (formErrorBanner) formErrorBanner.classList.add('hidden');
           confirmationState.classList.add('hidden');
           leadForm.classList.remove('hidden');
         });
@@ -1809,4 +2613,5 @@
     });
   </script>
 </body>
+
 </html>
